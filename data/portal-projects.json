@@ -1,0 +1,1395 @@
+{
+  "queries": {
+    "soliq": {
+      "term": "soliq",
+      "total": 26,
+      "truncated": false,
+      "projects": [
+        {
+          "title": "Vazirlar Mahkamasining “Soliq maʼmuriyatchiligini yanada takomillashtirish boʻyicha qoʻshimcha chora-tadbirlar toʻgʻrisida” 2020-yil 20-noyabrdagi 736-son qaroriga oʻzgartirish va qoʻshimchalar kiritish toʻgʻrisida",
+          "url": "https://regulation.adliya.uz/project/11513/37101",
+          "portal_status": "DONE",
+          "discussion_start": "2026-10-14",
+          "discussion_end": "2026-10-29",
+          "organization": "O‘zbekiston Respublikasi Soliq qo‘mitasi"
+        },
+        {
+          "title": "“Yuridik shaxslarni yirik soliq toʻlovchilar toifasiga kiritishning mezonlarini belgilash toʻgʻrisidagi nizomni tasdiqlash haqida”gi qarorni oʻz kuchini yoʻqotgan deb topish toʻgʻrisida",
+          "url": "https://regulation.adliya.uz/project/11309/36317",
+          "portal_status": "DONE",
+          "discussion_start": "2026-09-22",
+          "discussion_end": "2026-10-02",
+          "organization": "O‘zbekiston Respublikasi Soliq qo‘mitasi"
+        },
+        {
+          "title": "“Soliq hisobotining shakllarini tasdiqlash toʻgʻrisida”gi qarorga oʻzgartirishlar kiritish haqida",
+          "url": "https://regulation.adliya.uz/project/10730/35432",
+          "portal_status": "DONE",
+          "discussion_start": "2026-09-11",
+          "discussion_end": "2026-09-21",
+          "organization": "O‘zbekiston Respublikasi Soliq qo‘mitasi"
+        },
+        {
+          "title": "Oʻzbekiston Respublikasi Soliq kodeksining 181-moddasi beshinchi qismida nazarda tutilgan nazorat qilinadigan bitim predmeti deb eʼtirof etiladigan tovarlar roʻyxatini tasdiqlash toʻgʻrisida",
+          "url": "https://regulation.adliya.uz/project/10896/34729",
+          "portal_status": "DONE",
+          "discussion_start": "2026-08-20",
+          "discussion_end": "2026-08-30",
+          "organization": "Iqtisodiyot va moliya vazirligi huzuridagi Bojxona qo‘mitasi"
+        },
+        {
+          "title": "“Soliq-servis” AJ tomonidan soliq toʻlovchilarga xizmat koʻrsatishda zamonaviy yondashuvlarni joriy etish va fermer xoʻjaliklarining  buxgalteriya hisobini yuritish tartibi toʻgʻrisidagi nizomni  tasdiqlash haqida",
+          "url": "https://regulation.adliya.uz/project/10731/33869",
+          "portal_status": "DONE",
+          "discussion_start": "2026-07-31",
+          "discussion_end": "2026-08-10",
+          "organization": "O‘zbekiston Respublikasi Soliq qo‘mitasi"
+        },
+        {
+          "title": "Respublikaning ayrim hududlarida ekologik vaziyatni yaxshilash maqsadida Oʻzbekiston Respublikasining Soliq kodeksiga oʻzgartish va qoʻshimchalar kiritish toʻgʻrisida",
+          "url": "https://regulation.adliya.uz/project/10527/32979",
+          "portal_status": "DONE",
+          "discussion_start": "2026-07-16",
+          "discussion_end": "2026-07-31",
+          "organization": "O‘zbekiston Respublikasi Iqtisodiyot va moliya vazirligi"
+        },
+        {
+          "title": "Jismoniy shaxslarning ipoteka kreditlarini qoplashga yoʻnaltirilgan daromadlari boʻyicha soliq imtiyozlarini idoralararo axborot tizimlari maʼlumotlari asosida proaktiv tartibda qoʻllash toʻgʻrisida",
+          "url": "https://regulation.adliya.uz/project/10538/32905",
+          "portal_status": "DONE",
+          "discussion_start": "2026-07-16",
+          "discussion_end": "2026-07-31",
+          "organization": "O‘zbekiston Respublikasi Soliq qo‘mitasi"
+        },
+        {
+          "title": "Tovarlarni import qilishda va tovarlarni (xizmatlarni) realizatsiya qilishda toʻlanadigan qoʻshilgan qiymat soligʻi summalarini soliq va bojxona organlarida oʻzaro hisobga olish tartibi toʻgʻrisidagi nizomni tasdiqlash haqida",
+          "url": "https://regulation.adliya.uz/project/10721/32624",
+          "portal_status": "DONE",
+          "discussion_start": "2026-07-08",
+          "discussion_end": "2026-07-18",
+          "organization": "O‘zbekiston Respublikasi Iqtisodiyot va moliya vazirligi"
+        },
+        {
+          "title": "Banklar tomonidan yuridik va jismoniy shaxslarning  hisobvaraqlari yoki omonatlariga (depozitlariga) oid axborotlarni  soliq organiga taqdim etish tartibi toʻgʻrisidagi nizomni  tasdiqlash haqida",
+          "url": "https://regulation.adliya.uz/project/3405/31505",
+          "portal_status": "DONE",
+          "discussion_start": "2026-06-23",
+          "discussion_end": "2026-07-08",
+          "organization": "O‘zbekiston Respublikasi Soliq qo‘mitasi"
+        },
+        {
+          "title": "Oʼzbekiston Respublikasining Soliq kodeksiga kripto-aktivlar aylanmasi sohasini tartibga solishni yanada takomillashtirishga qaratilgan qoʼshimchalar kiritish toʼgʼrisida",
+          "url": "https://regulation.adliya.uz/project/10194/31244",
+          "portal_status": "DONE",
+          "discussion_start": "2026-08-04",
+          "discussion_end": "2026-08-19",
+          "organization": "O‘zbekiston Respublikasi Istiqbolli loyihalar milliy agentligi"
+        },
+        {
+          "title": "Xalqaro moliya institutlaridan va xorijiy hukumat moliya tashkilotlaridan jalb qilingan hamda jalb qilinadigan loyihalar boʻyicha soliq solishning alohida tartibi belgilangani munosabati bilan Oʻzbekiston Respublikasining ayrim qonun hujjatlariga oʻzgartirish va qoʻshimchalar kiritish toʻgʻrisida",
+          "url": "https://regulation.adliya.uz/project/9692/29914",
+          "portal_status": "DONE",
+          "discussion_start": "2026-05-22",
+          "discussion_end": "2026-06-06",
+          "organization": "O‘zbekiston Respublikasi Iqtisodiyot va moliya vazirligi"
+        },
+        {
+          "title": "Yuridik shaxslarning mol-mulkiga solinadigan soliq va yuridik shaxslardan olinadigan yer soligʻi boʻyicha soliq imtiyozlarini qoʻllash tartibi toʻgʻrisida",
+          "url": "https://regulation.adliya.uz/project/9574/29757",
+          "portal_status": "DONE",
+          "discussion_start": "2026-05-21",
+          "discussion_end": "2026-06-05",
+          "organization": "O‘zbekiston Respublikasi Soliq qo‘mitasi"
+        },
+        {
+          "title": "Xalqaro moliya institutlari va xorijiy hukumat moliya tashkilotlarining mablagʻlari hisobidan Oʻzbekiston Respublikasida amalga oshirilayotgan loyihalar doirasida sotib olinadigan hamda olib kiriladigan tovarlarga (xizmatlarga) soliq solish va qoʻshilgan qiymat soligʻini qoplash tartibi toʻgʻrisidagi nizomni tasdiqlash haqida",
+          "url": "https://regulation.adliya.uz/project/9691/29423",
+          "portal_status": "DONE",
+          "discussion_start": "2026-05-19",
+          "discussion_end": "2026-06-03",
+          "organization": "O‘zbekiston Respublikasi Iqtisodiyot va moliya vazirligi"
+        },
+        {
+          "title": "Xoʻjalik yurituvchi subyektlarning soliq solinadigan bazasini alohida xarajatlari boʻyicha kamaytirish tartibi toʻgʻrisidagi nizomni tasdiqlash haqida”gi qarorni va unga oʻzgartirishlarni oʻz kuchini yoʻqotgan deb topish toʻgʻrisida",
+          "url": "https://regulation.adliya.uz/project/9347/28977",
+          "portal_status": "DONE",
+          "discussion_start": "2026-04-29",
+          "discussion_end": "2026-05-09",
+          "organization": "O‘zbekiston Respublikasi Iqtisodiyot va moliya vazirligi"
+        },
+        {
+          "title": "Yaylov yerlarida qishloq xo‘jaligi mahsulotlarini yetishtirishni samarali tashkil etish maqsadida yer solig‘i bo‘yicha imtiyoz berish yoki orttirib hisoblashni nazarda tutuvchi O‘zbekiston Respublikasi Soliq kodeksiga qo‘shimchalar kiritish to‘g‘risida",
+          "url": "https://regulation.adliya.uz/project/9632/28286",
+          "portal_status": "DONE",
+          "discussion_start": "2026-04-24",
+          "discussion_end": "2026-05-09",
+          "organization": "O‘zbekiston Respublikasi Qishlоq хo‘jаligi vаzirligi"
+        },
+        {
+          "title": "Soliq kodeksiga soliq yukini kamaytirish bo‘yicha o‘zgartirish  va qo‘shimchalar kiritish to‘g‘risida",
+          "url": "https://regulation.adliya.uz/project/9045/27557",
+          "portal_status": "DONE",
+          "discussion_start": "2026-04-03",
+          "discussion_end": "2026-04-18",
+          "organization": "O’zbekiston Respublikasi Adliya vazirligi"
+        },
+        {
+          "title": "Konsert-tomosha faoliyatini amalga oshiruvchi shaxslarni soliqqa tortish va hisobini yuritish tizimini soddalashtirish toʻgʻrisida",
+          "url": "https://regulation.adliya.uz/project/8288/26841",
+          "portal_status": "DONE",
+          "discussion_start": "2026-03-26",
+          "discussion_end": "2026-04-10",
+          "organization": "O’zbekiston Respublikasi Adliya vazirligi"
+        },
+        {
+          "title": "O‘zbekiston Respublikasi Soliq kodeksining 429-moddasiga qishloq xo‘jaligi ekin maydonlari unumdorligini oshirishga qaratilgan qo‘shimcha va o‘zgartirishlar kiritish to‘g‘risida",
+          "url": "https://regulation.adliya.uz/project/8050/24876",
+          "portal_status": "DONE",
+          "discussion_start": "2026-02-20",
+          "discussion_end": "2026-03-07",
+          "organization": "O‘zbekiston Respublikasi Qishlоq хo‘jаligi vаzirligi"
+        },
+        {
+          "title": "“Soliq hisobotining shakllarini tasdiqlash toʻgʻrisida”gi  qarorga qoʻshimcha kiritish haqida\n",
+          "url": "https://regulation.adliya.uz/project/8609/23359",
+          "portal_status": "DONE",
+          "discussion_start": "2026-01-13",
+          "discussion_end": "2026-01-23",
+          "organization": "O‘zbekiston Respublikasi Soliq qo‘mitasi"
+        },
+        {
+          "title": "“Soliq hisobotining shakllarini tasdiqlash toʻgʻrisida”gi qarorga  oʻzgartirish va qoʻshimcha kiritish haqida",
+          "url": "https://regulation.adliya.uz/project/7568/18942",
+          "portal_status": "DONE",
+          "discussion_start": "2025-10-10",
+          "discussion_end": "2025-10-25",
+          "organization": "O‘zbekiston Respublikasi Soliq qo‘mitasi"
+        },
+        {
+          "title": "Suv resurslaridan foydalanganlik uchun soliq ma’murchiligini takomillashtirish maqsadida Vazirlar Mahkamasining 2020 yil 20 noyabrdagi “Soliq ma’muriyatchiligini yanada takomillashtirish bo‘yicha qo‘shimcha chora-tadbirlar to‘g‘risida” 736-son qaroriga o‘zgartirish va qo‘shimchalar kiritish haqida",
+          "url": "https://regulation.adliya.uz/project/7446/18767",
+          "portal_status": "DONE",
+          "discussion_start": "2025-10-14",
+          "discussion_end": "2025-10-29",
+          "organization": "O‘zbekiston Respublikasi Soliq qo‘mitasi"
+        },
+        {
+          "title": "“Soliq hisobotining shakllarini tasdiqlash toʻgʻrisida”gi qarorga oʻzgartirishlar kiritish toʻgʻrisida",
+          "url": "https://regulation.adliya.uz/project/7476/17961",
+          "portal_status": "DONE",
+          "discussion_start": "2025-09-17",
+          "discussion_end": "2025-10-02",
+          "organization": "O‘zbekiston Respublikasi Soliq qo‘mitasi"
+        },
+        {
+          "title": "Yuridik shaxslarni yirik soliq to‘lovchilar toifasiga kiritishning mezonlarini belgilash to‘g‘risidagi nizomga o‘zgartirish va qo‘shimchalar kiritish haqida",
+          "url": "https://regulation.adliya.uz/project/7463/17924",
+          "portal_status": "DONE",
+          "discussion_start": "2025-09-17",
+          "discussion_end": "2025-10-02",
+          "organization": "O‘zbekiston Respublikasi Soliq qo‘mitasi"
+        },
+        {
+          "title": "Davlat soliq xizmati organlari tomonidan soliq to‘lovchilar faoliyatida amalga oshiriladigan soliq nazorati tadbirini videotasvirga olish tartibi to‘g‘risidagi nizomga oʻzgartirishlar kiritish haqida",
+          "url": "https://regulation.adliya.uz/project/5698/10357",
+          "portal_status": "DONE",
+          "discussion_start": "2025-03-20",
+          "discussion_end": "2025-04-04",
+          "organization": "O‘zbekiston Respublikasi Vazirlar Mahkamasi huzuridagi Soliq qo‘mitasi"
+        },
+        {
+          "title": "“Moliyaviy va soliq hisobotlarini aloqaning telekommunikatsiya kanallari vositasida davlat soliq xizmati organlariga taqdim etish tartibi toʻgʻrisidagi nizomni tasdiqlash haqida”gi qarorga oʻzgartirishlar kiritish toʻgʻrisida",
+          "url": "https://regulation.adliya.uz/project/3894/7797",
+          "portal_status": "DONE",
+          "discussion_start": "2025-01-22",
+          "discussion_end": "2025-02-06",
+          "organization": "O‘zbekiston Respublikasi Vazirlar Mahkamasi huzuridagi Soliq qo‘mitasi"
+        },
+        {
+          "title": "Soliq tekshiruvlari samaradorligi oshirilishi munosabati bilan O‘zbekiston Respublikasi Hukumatining ayrim qarorlariga o‘zgartirish va qo‘shimchalar kiritish haqida",
+          "url": "https://regulation.adliya.uz/project/2805/7266",
+          "portal_status": "DONE",
+          "discussion_start": "2025-01-20",
+          "discussion_end": "2025-02-04",
+          "organization": "O‘zbekiston Respublikasi Vazirlar Mahkamasi huzuridagi Soliq qo‘mitasi"
+        }
+      ],
+      "checked_on": "2026-12-03"
+    },
+    "buxgalteriya": {
+      "term": "buxgalteriya",
+      "total": 13,
+      "truncated": false,
+      "projects": [
+        {
+          "title": "“Soliq-servis” AJ tomonidan soliq toʻlovchilarga xizmat koʻrsatishda zamonaviy yondashuvlarni joriy etish va fermer xoʻjaliklarining  buxgalteriya hisobini yuritish tartibi toʻgʻrisidagi nizomni  tasdiqlash haqida",
+          "url": "https://regulation.adliya.uz/project/10731/33869",
+          "portal_status": "DONE",
+          "discussion_start": "2026-07-31",
+          "discussion_end": "2026-08-10",
+          "organization": "O‘zbekiston Respublikasi Soliq qo‘mitasi"
+        },
+        {
+          "title": "Oʻzbekiston Respublikasi moliyaviy hisobotning milliy standarti (77-sonli MHMS) “Nodavlat notijorat tashkilotlari uchun soddalashtirilgan buxgalteriya hisobi va moliyaviy hisoboti”ni tasdiqlash haqida",
+          "url": "https://regulation.adliya.uz/project/10512/31355",
+          "portal_status": "DONE",
+          "discussion_start": "2026-06-19",
+          "discussion_end": "2026-06-29",
+          "organization": "O‘zbekiston Respublikasi Iqtisodiyot va moliya vazirligi"
+        },
+        {
+          "title": "“Moliyaviy hisobotning xalqaro standartlari boʻyicha oʻqitish va buxgalterlarni xalqaro sertifikatlash doirasida imtihonlarni topshirish xarajatlari qoplab beriladigan buxgalteriya hisobi sohasidagi xalqaro tashkilotlar va xalqaro buxgalter sertifikatlari roʻyxatini tasdiqlash haqida”gi buyruqni oʻz kuchini yoʻqotgan deb topish toʻgʻrisida",
+          "url": "https://regulation.adliya.uz/project/10482/31182",
+          "portal_status": "DONE",
+          "discussion_start": "2026-06-15",
+          "discussion_end": "2026-06-25",
+          "organization": "O‘zbekiston Respublikasi Iqtisodiyot va moliya vazirligi"
+        },
+        {
+          "title": "Nobank kredit tashkilotlarida buxgalteriya hisobini yuritish tartibi toʻgʻrisidagi yoʻriqnomani tasdiqlash haqidagi qarorga o‘zgartirish va qo‘shimchalar  kiritish to‘g‘risida",
+          "url": "https://regulation.adliya.uz/project/10377/30620",
+          "portal_status": "DONE",
+          "discussion_start": "2026-06-03",
+          "discussion_end": "2026-06-13",
+          "organization": "O‘zbekiston Respublikasi Markaziy banki"
+        },
+        {
+          "title": "Tijorat banklarida buxgalteriya hisobining hisobvaraqlar  rejasiga o‘zgartirish va qo‘shimchalar kiritish haqida",
+          "url": "https://regulation.adliya.uz/project/10116/29446",
+          "portal_status": "DONE",
+          "discussion_start": "2026-05-07",
+          "discussion_end": "2026-05-17",
+          "organization": "O‘zbekiston Respublikasi Markaziy banki"
+        },
+        {
+          "title": "O‘zbekiston Respublikasi banklarida  buxgalteriya hisobini yuritish va buxgalteriya ishlarini tashkil qilish tartibi to‘g‘risidagi yo‘riqnomaga o‘zgartirish va qo‘shimchalar kiritish haqida",
+          "url": "https://regulation.adliya.uz/project/9034/24436",
+          "portal_status": "DONE",
+          "discussion_start": "2026-02-03",
+          "discussion_end": "2026-02-13",
+          "organization": "O‘zbekiston Respublikasi Markaziy banki"
+        },
+        {
+          "title": "Buxgalteriya hisobi va moliyaviy hisobot toʻgʻrisida \n\n\n",
+          "url": "https://regulation.adliya.uz/project/7833/21044",
+          "portal_status": "DONE",
+          "discussion_start": "2025-11-28",
+          "discussion_end": "2025-12-08",
+          "organization": "O‘zbekiston Respublikasi Iqtisodiyot va moliya vazirligi"
+        },
+        {
+          "title": "Oʻzbekiston Respublikasi buxgalteriya hisobi milliy standarti (21-sonli BHMS) “Xoʻjalik yurituvchi subyektlarda buxgalteriya hisobining hisobvaraqlar rejasi va uni qoʻllash boʻyicha yoʻriqnoma”ga  qoʻshimchalar va oʻzgartirishlar kiritish haqida",
+          "url": "https://regulation.adliya.uz/project/6997/15742",
+          "portal_status": "DONE",
+          "discussion_start": "2025-07-29",
+          "discussion_end": "2025-08-13",
+          "organization": "O‘zbekiston Respublikasi Iqtisodiyot va moliya vazirligi"
+        },
+        {
+          "title": "O‘zbekiston Respublikasi buxgalteriya hisobining milliy standarti (6-sonli BHMS) “Ijara hisobi”ga o‘zgartirish va qo‘shimchalar kiritish haqida",
+          "url": "https://regulation.adliya.uz/project/6987/15676",
+          "portal_status": "DONE",
+          "discussion_start": "2025-07-28",
+          "discussion_end": "2025-08-12",
+          "organization": "O‘zbekiston Respublikasi Iqtisodiyot va moliya vazirligi"
+        },
+        {
+          "title": "“Buxgalteriya hisobida ijara operatsiyalarini aks ettirish tartibi to‘g‘risidagi  nizomni tasdiqlash haqida”gi buyruq, shuningdek unga o‘zgartirishlarni  o‘z kuchini yo‘qotgan deb topish to‘g‘risida",
+          "url": "https://regulation.adliya.uz/project/6981/15672",
+          "portal_status": "DONE",
+          "discussion_start": "2025-07-29",
+          "discussion_end": "2025-08-13",
+          "organization": "O‘zbekiston Respublikasi Iqtisodiyot va moliya vazirligi"
+        },
+        {
+          "title": "Budjet tashkilotlarida buxgalteriya hisobi toʻgʻrisidagi yoʻriqnomaga qoʻshimcha va oʻzgartirishlar kiritish haqida",
+          "url": "https://regulation.adliya.uz/project/6892/15307",
+          "portal_status": "DONE",
+          "discussion_start": "2025-07-14",
+          "discussion_end": "2025-07-29",
+          "organization": "O‘zbekiston Respublikasi Iqtisodiyot va moliya vazirligi"
+        },
+        {
+          "title": "Don va don mahsulotlarini qabul qilish, saqlash va sotish boʻyicha operatsiyalarning buxgalteriya hisobi va hisobotini tashkil etish toʻgʻrisidagi yoʻriqnomaga oʻzgartirishlar kiritish haqida",
+          "url": "https://regulation.adliya.uz/project/5116/8820",
+          "portal_status": "DONE",
+          "discussion_start": "2025-02-17",
+          "discussion_end": "2025-03-04",
+          "organization": "O‘zbekiston Respublikasi Iqtisodiyot va moliya vazirligi"
+        },
+        {
+          "title": "“Inventarizatsiya jarayonida aniqlangan mol-mulk kamomadi va ortiqchasining buxgalteriya hisobi tartibi toʻgʻrisida nizomni tasdiqlash haqida”gi qarorni, shuningdek unga oʻzgartirishlar va qoʻshimchalarni oʻz kuchini yoʻqotgan deb topish toʻgʻrisida",
+          "url": "https://regulation.adliya.uz/project/3223/4765",
+          "portal_status": "DONE",
+          "discussion_start": "2024-11-13",
+          "discussion_end": "2024-11-28",
+          "organization": "O‘zbekiston Respublikasi Iqtisodiyot va moliya vazirligi"
+        }
+      ],
+      "checked_on": "2026-12-03"
+    },
+    "moliyaviy hisobot": {
+      "term": "moliyaviy hisobot",
+      "total": 23,
+      "truncated": false,
+      "projects": [
+        {
+          "title": "Oʻzbekiston Respublikasi moliyaviy hisobotning milliy standarti (50-sonli MHMS) “Xaridorlar bilan tuzilgan shartnomalar bo‘yicha tushum va xarajatlar hisobi”ni tasdiqlash haqida",
+          "url": "https://regulation.adliya.uz/project/11939/38106",
+          "portal_status": "DONE",
+          "discussion_start": "2026-10-28",
+          "discussion_end": "2026-11-07",
+          "organization": "O‘zbekiston Respublikasi Iqtisodiyot va moliya vazirligi"
+        },
+        {
+          "title": "Oʻzbekiston Respublikasi moliyaviy hisobotning milliy standarti  (53-sonli MHMS) “Qarzlar bo‘yicha xarajatlar”ni tasdiqlash haqida",
+          "url": "https://regulation.adliya.uz/project/11909/37936",
+          "portal_status": "DONE",
+          "discussion_start": "2026-10-26",
+          "discussion_end": "2026-11-05",
+          "organization": "O‘zbekiston Respublikasi Iqtisodiyot va moliya vazirligi"
+        },
+        {
+          "title": "Oʻzbekiston Respublikasi moliyaviy hisobotning milliy standarti  (22-sonli MHMS) “Asosiy vositalar”ni tasdiqlash haqida",
+          "url": "https://regulation.adliya.uz/project/11908/37935",
+          "portal_status": "DONE",
+          "discussion_start": "2026-10-26",
+          "discussion_end": "2026-11-05",
+          "organization": "O‘zbekiston Respublikasi Iqtisodiyot va moliya vazirligi"
+        },
+        {
+          "title": "Oʻzbekiston Respublikasi moliyaviy hisobotning milliy standarti (20-sonli MHMS) “Tovar-moddiy zaxiralar”ni tasdiqlash haqida",
+          "url": "https://regulation.adliya.uz/project/11907/37931",
+          "portal_status": "DONE",
+          "discussion_start": "2026-10-26",
+          "discussion_end": "2026-11-05",
+          "organization": "O‘zbekiston Respublikasi Iqtisodiyot va moliya vazirligi"
+        },
+        {
+          "title": "Oʻzbekiston Respublikasi Moliyaviy hisobotning milliy standarti  (25-sonli MHMS) “Nomoddiy aktivlar”ni tasdiqlash haqida",
+          "url": "https://regulation.adliya.uz/project/11902/37926",
+          "portal_status": "DONE",
+          "discussion_start": "2026-10-26",
+          "discussion_end": "2026-11-05",
+          "organization": "O‘zbekiston Respublikasi Iqtisodiyot va moliya vazirligi"
+        },
+        {
+          "title": "Oʻzbekiston Respublikasi moliyaviy hisobotning milliy standarti (5-sonli MHMS) “Haqqoniy qiymatni baholash”ni tasdiqlash haqida",
+          "url": "https://regulation.adliya.uz/project/11903/37923",
+          "portal_status": "DONE",
+          "discussion_start": "2026-10-26",
+          "discussion_end": "2026-11-05",
+          "organization": "O‘zbekiston Respublikasi Iqtisodiyot va moliya vazirligi"
+        },
+        {
+          "title": "Oʻzbekiston Respublikasi Moliyaviy hisobotning milliy standarti (60-sonli MHMS) “Chet el valyutasidagi operatsiyalarni hisobga olish”ni tasdiqlash haqida",
+          "url": "https://regulation.adliya.uz/project/11900/37907",
+          "portal_status": "DONE",
+          "discussion_start": "2026-10-26",
+          "discussion_end": "2026-11-05",
+          "organization": "O‘zbekiston Respublikasi Iqtisodiyot va moliya vazirligi"
+        },
+        {
+          "title": "\nOʻzbekiston Respublikasi Moliyaviy hisobotning milliy standarti  7-son MHMS “Moliyaviy hisobotning milliy standartlarini birinchi marta qoʻllash”ni tasdiqlash haqida",
+          "url": "https://regulation.adliya.uz/project/11895/37902",
+          "portal_status": "DONE",
+          "discussion_start": "2026-10-26",
+          "discussion_end": "2026-11-05",
+          "organization": "O‘zbekiston Respublikasi Iqtisodiyot va moliya vazirligi"
+        },
+        {
+          "title": "\nOʻzbekiston Respublikasi Moliyaviy hisobotning milliy standarti  (10-sonli MHMS) “Pul mablagʻlari harakati toʻgʻrisidagi hisobot”ni tasdiqlash haqida",
+          "url": "https://regulation.adliya.uz/project/11897/37899",
+          "portal_status": "DONE",
+          "discussion_start": "2026-10-26",
+          "discussion_end": "2026-11-05",
+          "organization": "O‘zbekiston Respublikasi Iqtisodiyot va moliya vazirligi"
+        },
+        {
+          "title": "O‘zbekiston Respublikasi hududida qo‘llash uchun moliyaviy hisobotning xalqaro standartlari va unga tushuntirishlar matnini tan olish to‘g‘risidagi buyrug‘iga o‘zgartirish va qo‘shimchalar kiritish to‘g‘risida",
+          "url": "https://regulation.adliya.uz/project/11698/37121",
+          "portal_status": "DONE",
+          "discussion_start": "2026-10-09",
+          "discussion_end": "2026-10-19",
+          "organization": "O‘zbekiston Respublikasi Iqtisodiyot va moliya vazirligi"
+        },
+        {
+          "title": "\nOʻzbekiston Respublikasi moliyaviy hisobotning milliy standarti  (70-sonli MHMS) “Qishloq xo‘jaligi faoliyati hisobi”ni tasdiqlash haqida\n\n",
+          "url": "https://regulation.adliya.uz/project/10841/33854",
+          "portal_status": "DONE",
+          "discussion_start": "2026-07-31",
+          "discussion_end": "2026-08-10",
+          "organization": "O‘zbekiston Respublikasi Iqtisodiyot va moliya vazirligi"
+        },
+        {
+          "title": "Oʻzbekiston Respublikasi Moliyaviy hisobotning milliy standarti \n(1-sonli MHMS) “Moliyaviy hisobotni taqdim etish va yoritib berish”ni tasdiqlash haqida\n\n",
+          "url": "https://regulation.adliya.uz/project/10617/32118",
+          "portal_status": "DONE",
+          "discussion_start": "2026-06-29",
+          "discussion_end": "2026-07-09",
+          "organization": "O‘zbekiston Respublikasi Iqtisodiyot va moliya vazirligi"
+        },
+        {
+          "title": "Oʻzbekiston Respublikasi moliyaviy hisobotning milliy standarti (77-sonli MHMS) “Nodavlat notijorat tashkilotlari uchun soddalashtirilgan buxgalteriya hisobi va moliyaviy hisoboti”ni tasdiqlash haqida",
+          "url": "https://regulation.adliya.uz/project/10512/31355",
+          "portal_status": "DONE",
+          "discussion_start": "2026-06-19",
+          "discussion_end": "2026-06-29",
+          "organization": "O‘zbekiston Respublikasi Iqtisodiyot va moliya vazirligi"
+        },
+        {
+          "title": "“Moliyaviy hisobotning xalqaro standartlari boʻyicha oʻqitish va buxgalterlarni xalqaro sertifikatlash doirasida imtihonlarni topshirish xarajatlari qoplab beriladigan buxgalteriya hisobi sohasidagi xalqaro tashkilotlar va xalqaro buxgalter sertifikatlari roʻyxatini tasdiqlash haqida”gi buyruqni oʻz kuchini yoʻqotgan deb topish toʻgʻrisida",
+          "url": "https://regulation.adliya.uz/project/10482/31182",
+          "portal_status": "DONE",
+          "discussion_start": "2026-06-15",
+          "discussion_end": "2026-06-25",
+          "organization": "O‘zbekiston Respublikasi Iqtisodiyot va moliya vazirligi"
+        },
+        {
+          "title": "“Tijorat banklarining hisob siyosati va moliyaviy hisobotlariga qoʻyiladigan talablar toʻgʻrisidagi nizomni tasdiqlash toʻgʻrisida”gi qarorga  oʻzgartirish va qoʻshimchalar kiritish haqida",
+          "url": "https://regulation.adliya.uz/project/10307/30332",
+          "portal_status": "DONE",
+          "discussion_start": "2026-05-26",
+          "discussion_end": "2026-06-05",
+          "organization": "O‘zbekiston Respublikasi Markaziy banki"
+        },
+        {
+          "title": "Moliyaviy hisobotning xalqaro standartlarining barqarorlik toʻgʻrisidagi maʼlumotlarni oshkor etish standartlari hujjatlari matnini tan olish va ularni joriy etish tartibi toʻgʻrisidagi nizomni tasdiqlash haqida",
+          "url": "https://regulation.adliya.uz/project/9826/28428",
+          "portal_status": "DONE",
+          "discussion_start": "2026-04-24",
+          "discussion_end": "2026-05-09",
+          "organization": "O‘zbekiston Respublikasi Iqtisodiyot va moliya vazirligi"
+        },
+        {
+          "title": "Moliyaviy hisobotni taqdim etish uchun konseptual asosni tasdiqlash haqida",
+          "url": "https://regulation.adliya.uz/project/9475/26190",
+          "portal_status": "DONE",
+          "discussion_start": "2026-03-07",
+          "discussion_end": "2026-03-17",
+          "organization": "O‘zbekiston Respublikasi Iqtisodiyot va moliya vazirligi"
+        },
+        {
+          "title": "\n\nOʻzbekiston Respublikasi moliyaviy hisobotning milliy standarti  (3-sonli MHMS) “Hisob siyosati, hisob baholaridagi oʻzgarishlar  va xatolar”ni tasdiqlash haqida \n\n",
+          "url": "https://regulation.adliya.uz/project/9368/25839",
+          "portal_status": "DONE",
+          "discussion_start": "2026-02-28",
+          "discussion_end": "2026-03-10",
+          "organization": "O‘zbekiston Respublikasi Iqtisodiyot va moliya vazirligi"
+        },
+        {
+          "title": "Buxgalteriya hisobi va moliyaviy hisobot toʻgʻrisida \n\n\n",
+          "url": "https://regulation.adliya.uz/project/7833/21044",
+          "portal_status": "DONE",
+          "discussion_start": "2025-11-28",
+          "discussion_end": "2025-12-08",
+          "organization": "O‘zbekiston Respublikasi Iqtisodiyot va moliya vazirligi"
+        },
+        {
+          "title": "Jamoat ahamiyatiga ega tashkilotlar toifasiga kiritish mezonlari, ularning moliyaviy hisobotlari va auditiga qo‘yiladigan talablar hamda Jamoat ahamiyatiga ega tashkilotlar reyestrini shakllantirish va yuritish tartibi toʻgʻrisidagi nizomni tasdiqlash haqida",
+          "url": "https://regulation.adliya.uz/project/8041/20320",
+          "portal_status": "DONE",
+          "discussion_start": "2025-11-12",
+          "discussion_end": "2025-11-22",
+          "organization": "O‘zbekiston Respublikasi Iqtisodiyot va moliya vazirligi"
+        },
+        {
+          "title": "Oʻzbekiston Respublikasi hududida qoʻllash uchun moliyaviy hisobotning xalqaro standartlariga oʻzgartirish va qoʻshimchalarni tan olish toʻgʻrisida",
+          "url": "https://regulation.adliya.uz/project/6598/13991",
+          "portal_status": "DONE",
+          "discussion_start": "2025-06-12",
+          "discussion_end": "2025-06-27",
+          "organization": "O‘zbekiston Respublikasi Iqtisodiyot va moliya vazirligi"
+        },
+        {
+          "title": "Oʻzbekiston Respublikasi hududida qoʻllash uchun moliyaviy hisobotning xalqaro standartlariga oʻzgartirish va qoʻshimchalarni tan olish toʻgʻrisida",
+          "url": "https://regulation.adliya.uz/project/6341/12956",
+          "portal_status": "DONE",
+          "discussion_start": "2025-05-17",
+          "discussion_end": "2025-06-01",
+          "organization": "O‘zbekiston Respublikasi Iqtisodiyot va moliya vazirligi"
+        },
+        {
+          "title": "Davlat maqsadli jamgʻarmalarining xarajatlar smetasi hamda moliyaviy hisobotlarini tuzish, tasdiqlash va taqdim etish tartibi toʻgʻrisidagi nizomga oʻzgartirishlar kiritish haqida",
+          "url": "https://regulation.adliya.uz/project/5804/10675",
+          "portal_status": "DONE",
+          "discussion_start": "2025-03-29",
+          "discussion_end": "2025-04-13",
+          "organization": "O‘zbekiston Respublikasi Iqtisodiyot va moliya vazirligi"
+        }
+      ],
+      "checked_on": "2026-12-03"
+    },
+    "MHMS": {
+      "term": "MHMS",
+      "total": 13,
+      "truncated": false,
+      "projects": [
+        {
+          "title": "Oʻzbekiston Respublikasi moliyaviy hisobotning milliy standarti (50-sonli MHMS) “Xaridorlar bilan tuzilgan shartnomalar bo‘yicha tushum va xarajatlar hisobi”ni tasdiqlash haqida",
+          "url": "https://regulation.adliya.uz/project/11939/38106",
+          "portal_status": "DONE",
+          "discussion_start": "2026-10-28",
+          "discussion_end": "2026-11-07",
+          "organization": "O‘zbekiston Respublikasi Iqtisodiyot va moliya vazirligi"
+        },
+        {
+          "title": "Oʻzbekiston Respublikasi moliyaviy hisobotning milliy standarti  (53-sonli MHMS) “Qarzlar bo‘yicha xarajatlar”ni tasdiqlash haqida",
+          "url": "https://regulation.adliya.uz/project/11909/37936",
+          "portal_status": "DONE",
+          "discussion_start": "2026-10-26",
+          "discussion_end": "2026-11-05",
+          "organization": "O‘zbekiston Respublikasi Iqtisodiyot va moliya vazirligi"
+        },
+        {
+          "title": "Oʻzbekiston Respublikasi moliyaviy hisobotning milliy standarti  (22-sonli MHMS) “Asosiy vositalar”ni tasdiqlash haqida",
+          "url": "https://regulation.adliya.uz/project/11908/37935",
+          "portal_status": "DONE",
+          "discussion_start": "2026-10-26",
+          "discussion_end": "2026-11-05",
+          "organization": "O‘zbekiston Respublikasi Iqtisodiyot va moliya vazirligi"
+        },
+        {
+          "title": "Oʻzbekiston Respublikasi moliyaviy hisobotning milliy standarti (20-sonli MHMS) “Tovar-moddiy zaxiralar”ni tasdiqlash haqida",
+          "url": "https://regulation.adliya.uz/project/11907/37931",
+          "portal_status": "DONE",
+          "discussion_start": "2026-10-26",
+          "discussion_end": "2026-11-05",
+          "organization": "O‘zbekiston Respublikasi Iqtisodiyot va moliya vazirligi"
+        },
+        {
+          "title": "Oʻzbekiston Respublikasi Moliyaviy hisobotning milliy standarti  (25-sonli MHMS) “Nomoddiy aktivlar”ni tasdiqlash haqida",
+          "url": "https://regulation.adliya.uz/project/11902/37926",
+          "portal_status": "DONE",
+          "discussion_start": "2026-10-26",
+          "discussion_end": "2026-11-05",
+          "organization": "O‘zbekiston Respublikasi Iqtisodiyot va moliya vazirligi"
+        },
+        {
+          "title": "Oʻzbekiston Respublikasi moliyaviy hisobotning milliy standarti (5-sonli MHMS) “Haqqoniy qiymatni baholash”ni tasdiqlash haqida",
+          "url": "https://regulation.adliya.uz/project/11903/37923",
+          "portal_status": "DONE",
+          "discussion_start": "2026-10-26",
+          "discussion_end": "2026-11-05",
+          "organization": "O‘zbekiston Respublikasi Iqtisodiyot va moliya vazirligi"
+        },
+        {
+          "title": "Oʻzbekiston Respublikasi Moliyaviy hisobotning milliy standarti (60-sonli MHMS) “Chet el valyutasidagi operatsiyalarni hisobga olish”ni tasdiqlash haqida",
+          "url": "https://regulation.adliya.uz/project/11900/37907",
+          "portal_status": "DONE",
+          "discussion_start": "2026-10-26",
+          "discussion_end": "2026-11-05",
+          "organization": "O‘zbekiston Respublikasi Iqtisodiyot va moliya vazirligi"
+        },
+        {
+          "title": "\nOʻzbekiston Respublikasi Moliyaviy hisobotning milliy standarti  7-son MHMS “Moliyaviy hisobotning milliy standartlarini birinchi marta qoʻllash”ni tasdiqlash haqida",
+          "url": "https://regulation.adliya.uz/project/11895/37902",
+          "portal_status": "DONE",
+          "discussion_start": "2026-10-26",
+          "discussion_end": "2026-11-05",
+          "organization": "O‘zbekiston Respublikasi Iqtisodiyot va moliya vazirligi"
+        },
+        {
+          "title": "\nOʻzbekiston Respublikasi Moliyaviy hisobotning milliy standarti  (10-sonli MHMS) “Pul mablagʻlari harakati toʻgʻrisidagi hisobot”ni tasdiqlash haqida",
+          "url": "https://regulation.adliya.uz/project/11897/37899",
+          "portal_status": "DONE",
+          "discussion_start": "2026-10-26",
+          "discussion_end": "2026-11-05",
+          "organization": "O‘zbekiston Respublikasi Iqtisodiyot va moliya vazirligi"
+        },
+        {
+          "title": "\nOʻzbekiston Respublikasi moliyaviy hisobotning milliy standarti  (70-sonli MHMS) “Qishloq xo‘jaligi faoliyati hisobi”ni tasdiqlash haqida\n\n",
+          "url": "https://regulation.adliya.uz/project/10841/33854",
+          "portal_status": "DONE",
+          "discussion_start": "2026-07-31",
+          "discussion_end": "2026-08-10",
+          "organization": "O‘zbekiston Respublikasi Iqtisodiyot va moliya vazirligi"
+        },
+        {
+          "title": "Oʻzbekiston Respublikasi Moliyaviy hisobotning milliy standarti \n(1-sonli MHMS) “Moliyaviy hisobotni taqdim etish va yoritib berish”ni tasdiqlash haqida\n\n",
+          "url": "https://regulation.adliya.uz/project/10617/32118",
+          "portal_status": "DONE",
+          "discussion_start": "2026-06-29",
+          "discussion_end": "2026-07-09",
+          "organization": "O‘zbekiston Respublikasi Iqtisodiyot va moliya vazirligi"
+        },
+        {
+          "title": "Oʻzbekiston Respublikasi moliyaviy hisobotning milliy standarti (77-sonli MHMS) “Nodavlat notijorat tashkilotlari uchun soddalashtirilgan buxgalteriya hisobi va moliyaviy hisoboti”ni tasdiqlash haqida",
+          "url": "https://regulation.adliya.uz/project/10512/31355",
+          "portal_status": "DONE",
+          "discussion_start": "2026-06-19",
+          "discussion_end": "2026-06-29",
+          "organization": "O‘zbekiston Respublikasi Iqtisodiyot va moliya vazirligi"
+        },
+        {
+          "title": "\n\nOʻzbekiston Respublikasi moliyaviy hisobotning milliy standarti  (3-sonli MHMS) “Hisob siyosati, hisob baholaridagi oʻzgarishlar  va xatolar”ni tasdiqlash haqida \n\n",
+          "url": "https://regulation.adliya.uz/project/9368/25839",
+          "portal_status": "DONE",
+          "discussion_start": "2026-02-28",
+          "discussion_end": "2026-03-10",
+          "organization": "O‘zbekiston Respublikasi Iqtisodiyot va moliya vazirligi"
+        }
+      ],
+      "checked_on": "2026-12-03"
+    },
+    "mehnat kodeksi": {
+      "term": "mehnat kodeksi",
+      "total": 0,
+      "truncated": false,
+      "projects": [],
+      "checked_on": "2026-12-03"
+    },
+    "hisobvaraq": {
+      "term": "hisobvaraq",
+      "total": 12,
+      "truncated": false,
+      "projects": [
+        {
+          "title": "Oʻzbekiston Respublikasi Iqtisodiyot va moliya vazirligining axborot tizimida shaxsiy gʻazna hisobvaraqlarini yuritish qoidalariga oʻzgartirish va qoʻshimchalar kiritish toʻgʻrisida",
+          "url": "https://regulation.adliya.uz/project/11718/37597",
+          "portal_status": "DONE",
+          "discussion_start": "2026-10-20",
+          "discussion_end": "2026-10-30",
+          "organization": "O‘zbekiston Respublikasi Iqtisodiyot va moliya vazirligi"
+        },
+        {
+          "title": "Markazlashtirilgan manbalar hisobidan bajarilgan qurilish-montaj  ishlari va qilingan xarajatlar boʻyicha hisobvaraq-fakturalarni  elektron shaklda rasmiylashtirish tartibini belgilash toʻgʻrisida",
+          "url": "https://regulation.adliya.uz/project/11078/35686",
+          "portal_status": "DONE",
+          "discussion_start": "2026-09-21",
+          "discussion_end": "2026-10-06",
+          "organization": "O‘zbekiston Respublikasi Iqtisodiyot va moliya vazirligi"
+        },
+        {
+          "title": "Ichki ishlar organlarining banklardagi hisobvaraqlaridan tezkor-qidiruv tadbirlarini o‘tkazish maqsadida naqd milliy va chet el valyutasini olish, ulardan foydalanish, saqlash hamda qaytarish tartibi to‘g‘risidagi nizomga o‘zgartirish va qo‘shimchalar kiritish haqida",
+          "url": "https://regulation.adliya.uz/project/9985/31601",
+          "portal_status": "DONE",
+          "discussion_start": "2026-06-19",
+          "discussion_end": "2026-06-29",
+          "organization": "O‘zbekiston Respublikasi Ichki ishlar vazirligi"
+        },
+        {
+          "title": "Banklar tomonidan yuridik va jismoniy shaxslarning  hisobvaraqlari yoki omonatlariga (depozitlariga) oid axborotlarni  soliq organiga taqdim etish tartibi toʻgʻrisidagi nizomni  tasdiqlash haqida",
+          "url": "https://regulation.adliya.uz/project/3405/31505",
+          "portal_status": "DONE",
+          "discussion_start": "2026-06-23",
+          "discussion_end": "2026-07-08",
+          "organization": "O‘zbekiston Respublikasi Soliq qo‘mitasi"
+        },
+        {
+          "title": "Tijorat banklarida buxgalteriya hisobining hisobvaraqlar  rejasiga o‘zgartirish va qo‘shimchalar kiritish haqida",
+          "url": "https://regulation.adliya.uz/project/10116/29446",
+          "portal_status": "DONE",
+          "discussion_start": "2026-05-07",
+          "discussion_end": "2026-05-17",
+          "organization": "O‘zbekiston Respublikasi Markaziy banki"
+        },
+        {
+          "title": "Oʻzbekiston Respublikasi Xalq bankidagi fuqarolarning shaxsiy jamgʻarib boriladigan pensiya hisobvaraqlariga ixtiyoriy ravishda yoʻnaltiriladigan mablagʻlarga jismoniy shaxslardan olinadigan daromad soligʻi boʻyicha imtiyozni qoʻllash tartibi toʻgʻrisidagi nizomga oʻzgartirish va qoʻshimchalar kiritish haqida",
+          "url": "https://regulation.adliya.uz/project/9511/27292",
+          "portal_status": "DONE",
+          "discussion_start": "2026-03-29",
+          "discussion_end": "2026-04-08",
+          "organization": "O‘zbekiston Respublikasi Iqtisodiyot va moliya vazirligi"
+        },
+        {
+          "title": "Oʻzbekiston Respublikasi Iqtisodiyot va moliya vazirligining axborot tizimida shaxsiy gʻazna hisobvaraqlarini yuritish qoidalariga oʻzgartirishlar kiritish toʻgʻrisida",
+          "url": "https://regulation.adliya.uz/project/9502/26314",
+          "portal_status": "DONE",
+          "discussion_start": "2026-03-11",
+          "discussion_end": "2026-03-21",
+          "organization": "O‘zbekiston Respublikasi Iqtisodiyot va moliya vazirligi"
+        },
+        {
+          "title": "Oʻzbekiston Respublikasi Iqtisodiyot va moliya vazirligining axborot tizimida shaxsiy gʻazna hisobvaraqlarini yuritish qoidalariga oʻzgartirishlar kiritish toʻgʻrisida",
+          "url": "https://regulation.adliya.uz/project/7262/17093",
+          "portal_status": "DONE",
+          "discussion_start": "2025-08-25",
+          "discussion_end": "2025-09-09",
+          "organization": "O‘zbekiston Respublikasi Iqtisodiyot va moliya vazirligi"
+        },
+        {
+          "title": "Oʻzbekiston Respublikasi buxgalteriya hisobi milliy standarti (21-sonli BHMS) “Xoʻjalik yurituvchi subyektlarda buxgalteriya hisobining hisobvaraqlar rejasi va uni qoʻllash boʻyicha yoʻriqnoma”ga  qoʻshimchalar va oʻzgartirishlar kiritish haqida",
+          "url": "https://regulation.adliya.uz/project/6997/15742",
+          "portal_status": "DONE",
+          "discussion_start": "2025-07-29",
+          "discussion_end": "2025-08-13",
+          "organization": "O‘zbekiston Respublikasi Iqtisodiyot va moliya vazirligi"
+        },
+        {
+          "title": "Oʻzbekiston Respublikasi Iqtisodiyot va moliya vazirligining axborot tizimida shaxsiy gʻazna hisobvaraqlarini yuritish qoidalarining 3-ilovasiga oʻzgartirishlar kiritish toʻgʻrisida",
+          "url": "https://regulation.adliya.uz/project/3334/4948",
+          "portal_status": "DONE",
+          "discussion_start": "2024-11-18",
+          "discussion_end": "2024-12-03",
+          "organization": "O‘zbekiston Respublikasi Iqtisodiyot va moliya vazirligi"
+        },
+        {
+          "title": "“O‘zbekiston Respublikasi Moliya vazirligi g‘aznachiligiga insonparvarlik yordami va texnik ko‘maklashish vositalarini oluvchilar tomonidan bank hisobvaraqlaridan ko‘chirmalar va insonparvarlik yordami hamda texnik ko‘maklashish vositalari to‘g‘risidagi ma’lumotlarni taqdim etish qoidalarini tasdiqlash to‘g‘risida”gi buyruqni o‘z kuchini yo‘qotgan deb topish haqida",
+          "url": "https://regulation.adliya.uz/project/2691/3417",
+          "portal_status": "DONE",
+          "discussion_start": "2024-10-15",
+          "discussion_end": "2024-10-30",
+          "organization": "O‘zbekiston Respublikasi Iqtisodiyot va moliya vazirligi"
+        },
+        {
+          "title": "“Xoʻjalik yurituvchi subyektlarning bank hisobvaraqlaridan pul mablagʻlarini hisobdan chiqarish tartibi toʻgʻrisidagi yoʻriqnomani tasdiqlash haqida”gi qarorga oʻzgartirishlar va qoʻshimcha kiritish toʻgʻrisida",
+          "url": "https://regulation.adliya.uz/project/2528/3216",
+          "portal_status": "DONE",
+          "discussion_start": "2024-10-14",
+          "discussion_end": "2024-10-29",
+          "organization": "O'zbekiston Respublikasi Markaziy banki"
+        }
+      ],
+      "checked_on": "2026-12-03"
+    },
+    "bojxona": {
+      "term": "bojxona",
+      "total": 42,
+      "truncated": false,
+      "projects": [
+        {
+          "title": "Bojxona tartibotlarini soddalashtirish munosabati bilan Oʻzbekiston Respublikasi Hukumatining ayrim qarorlariga oʻzgartirish va qoʻshimchalar kiritish toʻgʻrisida",
+          "url": "https://regulation.adliya.uz/project/11538/38107",
+          "portal_status": "DONE",
+          "discussion_start": "2026-11-03",
+          "discussion_end": "2026-11-18",
+          "organization": "O‘zbekiston Respublikasi Iqtisodiyot va moliya vazirligi"
+        },
+        {
+          "title": "Tovarlarning bojxona qiymatini aniqlash bo‘yicha dastlabki qarorni qabul qilish tartibi to‘g‘risidagi nizomni tasdiqlash haqida",
+          "url": "https://regulation.adliya.uz/project/11820/37924",
+          "portal_status": "DONE",
+          "discussion_start": "2026-10-26",
+          "discussion_end": "2026-11-05",
+          "organization": "Iqtisodiyot va moliya vazirligi huzuridagi Bojxona qo‘mitasi"
+        },
+        {
+          "title": "Vazirlar Mahkamasining 2019-yil 18-noyabrdagi 912-son qarori bilan tasdiqlangan Oʻzbekiston Respublikasining Davlat chegarasi orqali shaxslar, transport vositalari va tovarlarni oʻtkazish punktlarida chegara, bojxona, sanitariya-karantin, fitosanitariya va veterinariya nazoratidan oʻtkazish tartibi toʻgʻrisida  Nizomga qoʻshimchalar kiritish haqida",
+          "url": "https://regulation.adliya.uz/project/11688/37522",
+          "portal_status": "DONE",
+          "discussion_start": "2026-10-21",
+          "discussion_end": "2026-11-05",
+          "organization": "O‘zbekiston Respublikasi Iqtisodiyot va moliya vazirligi"
+        },
+        {
+          "title": "Yoʻlovchi bojxona deklaratsiyasini toʻldirish va rasmiylashtirish tartibi toʻgʻrisidagi yoʻriqnomaga qoʻshimchalar va oʻzgartirish kiritish haqida",
+          "url": "https://regulation.adliya.uz/project/11693/37286",
+          "portal_status": "DONE",
+          "discussion_start": "2026-10-15",
+          "discussion_end": "2026-10-25",
+          "organization": "Iqtisodiyot va moliya vazirligi huzuridagi Bojxona qo‘mitasi"
+        },
+        {
+          "title": "O‘zbekiston Respublikasi hududiga bojxona to‘lovlari bo‘yicha imtiyozlar qo‘llagan holda olib kiriladigan (import qilinadigan) tovarlar ro‘yxatlarini kompleks ekspertizadan o‘tkazish hamda oʻxshashi respublikada ishlab chiqarilmaydigan deb topish mezonlari va tartibi to‘g‘risidagi Nizomni tasdiqlash haqida",
+          "url": "https://regulation.adliya.uz/project/10220/33343",
+          "portal_status": "DONE",
+          "discussion_start": "2026-07-28",
+          "discussion_end": "2026-08-12",
+          "organization": "O‘zbekiston Respublikasi Sanoat kooperatsiyasi va davlat xaridlari agentligi "
+        },
+        {
+          "title": "Tovarlarni import qilishda va tovarlarni (xizmatlarni) realizatsiya qilishda toʻlanadigan qoʻshilgan qiymat soligʻi summalarini soliq va bojxona organlarida oʻzaro hisobga olish tartibi toʻgʻrisidagi nizomni tasdiqlash haqida",
+          "url": "https://regulation.adliya.uz/project/10721/32624",
+          "portal_status": "DONE",
+          "discussion_start": "2026-07-08",
+          "discussion_end": "2026-07-18",
+          "organization": "O‘zbekiston Respublikasi Iqtisodiyot va moliya vazirligi"
+        },
+        {
+          "title": "Bojxona yuk deklaratsiyasini oʻzgartirish, unga qoʻshimcha kiritish, uni qayta rasmiylashtirish, qaytarib olish va bekor qilish tartibi toʻgʻrisidagi nizomga oʻzgartirish va qoʻshimchalar kiritish haqida",
+          "url": "https://regulation.adliya.uz/project/10171/30856",
+          "portal_status": "DONE",
+          "discussion_start": "2026-06-08",
+          "discussion_end": "2026-06-18",
+          "organization": "Iqtisodiyot va moliya vazirligi huzuridagi Bojxona qo‘mitasi"
+        },
+        {
+          "title": "Bojxona maʼmurchiligi va tashqi savdo tartibotlarini yanada soddalashtirilishi munosabati bilan “Vazirlar Mahkamasining Bojxona sohasidagi ayrim tartib-taomillarni yanada takomillashtirish toʻgʻrisida”gi  2025-yil 11-noyabrdagi 700-son qaroriga oʻzgartirish va qoʻshimchalar kiritish toʻgʻrisida",
+          "url": "https://regulation.adliya.uz/project/9902/30266",
+          "portal_status": "DONE",
+          "discussion_start": "2026-06-03",
+          "discussion_end": "2026-06-18",
+          "organization": "O‘zbekiston Respublikasi Iqtisodiyot va moliya vazirligi"
+        },
+        {
+          "title": "Bojxona yuk deklaratsiyasini toʻldirish tartibi toʻgʻrisidagi yoʻriqnomaga oʻzgartirish va qoʻshimchalar kiritish haqida",
+          "url": "https://regulation.adliya.uz/project/9854/29843",
+          "portal_status": "DONE",
+          "discussion_start": "2026-05-16",
+          "discussion_end": "2026-05-26",
+          "organization": "Iqtisodiyot va moliya vazirligi huzuridagi Bojxona qo‘mitasi"
+        },
+        {
+          "title": "Bojxonaga oid ayrim huquqbuzarliklar uchun javobgarlik choralarni liberallashtirilishi munosabati bilan Oʻzbekiston Respublikasining Maʼmuriy javobgarlik toʻgʻrisidagi kodeksiga oʻzgartirish va qoʻshimchalar kiritish toʻgʻrisida ",
+          "url": "https://regulation.adliya.uz/project/9979/29798",
+          "portal_status": "DONE",
+          "discussion_start": "2026-05-18",
+          "discussion_end": "2026-06-02",
+          "organization": "O‘zbekiston Respublikasi Iqtisodiyot va moliya vazirligi"
+        },
+        {
+          "title": "Bojxona maʼmuriyatchiligini takomillashtirilishi va tashqi savdo tartibotlarini soddalashtirilishi munosabati bilan Oʻzbekiston Respublikasining ayrim qonun hujjatlariga qoʻshimcha va oʻzgartirishlar kiritish toʻgʻrisida",
+          "url": "https://regulation.adliya.uz/project/9966/29795",
+          "portal_status": "DONE",
+          "discussion_start": "2026-05-18",
+          "discussion_end": "2026-06-02",
+          "organization": "O‘zbekiston Respublikasi Iqtisodiyot va moliya vazirligi"
+        },
+        {
+          "title": "Oʻxshashi respublikada ishlab chiqarilmaydigan tovarlarni import qilishda bojxona imtiyozlarini qoʻllash tartibini takomillashtirish va raqamlashtirish chora-tadbirlari toʻgʻrisida",
+          "url": "https://regulation.adliya.uz/project/9624/27784",
+          "portal_status": "DONE",
+          "discussion_start": "2026-04-18",
+          "discussion_end": "2026-05-03",
+          "organization": "O‘zbekiston Respublikasi Iqtisodiyot va moliya vazirligi"
+        },
+        {
+          "title": "Dastlabki, davriy va toʻliq boʻlmagan bojxona yuk deklaratsiyalarini rasmiylashtirish  tartibi toʻgʻrisidagi nizomga  oʻzgartirish va qo‘shimchalar kiritish haqida",
+          "url": "https://regulation.adliya.uz/project/9714/27625",
+          "portal_status": "DONE",
+          "discussion_start": "2026-04-04",
+          "discussion_end": "2026-04-14",
+          "organization": "Iqtisodiyot va moliya vazirligi huzuridagi Bojxona qo‘mitasi"
+        },
+        {
+          "title": "Bojxona maʼmuriyatchiligi va tashqi savdo tartibotlarini yanada soddalashtirilishi munosabati bilan Oʻzbekiston Respublikasining ayrim qonun hujjatlariga qoʻshimcha va oʻzgartirishlar kiritish toʻgʻrisida",
+          "url": "https://regulation.adliya.uz/project/9079/25407",
+          "portal_status": "DONE",
+          "discussion_start": "2026-03-03",
+          "discussion_end": "2026-03-18",
+          "organization": "O‘zbekiston Respublikasi Iqtisodiyot va moliya vazirligi"
+        },
+        {
+          "title": "Temir yoʻl transporti yoʻlovchilarining qoʻl yukini, bagajini, valyutasini va valyuta boyliklarini bojxona nazoratidan oʻtkazish va rasmiylashtirish tartibi toʻgʻrisidagi nizomning 1-bandiga oʻzgartirish kiritish haqida",
+          "url": "https://regulation.adliya.uz/project/9196/25056",
+          "portal_status": "DONE",
+          "discussion_start": "2026-02-14",
+          "discussion_end": "2026-02-24",
+          "organization": "Iqtisodiyot va moliya vazirligi huzuridagi Bojxona qo‘mitasi"
+        },
+        {
+          "title": "\"Bojxona ishi sohasida qoʻllaniladigan ayrim hujjatlar va hisobotlar shakllarini tasdiqlash toʻgʻrisida”gi qarorga oʻzgartirishlar va qo‘shimchalar kiritish haqida",
+          "url": "https://regulation.adliya.uz/project/8980/24588",
+          "portal_status": "DONE",
+          "discussion_start": "2026-02-05",
+          "discussion_end": "2026-02-15",
+          "organization": "Iqtisodiyot va moliya vazirligi huzuridagi Bojxona qo‘mitasi"
+        },
+        {
+          "title": "Bojxona organlari tomonidan tadbirkorlik subyektlariga bojxona toʻlovlarini kechiktirib yoki boʻlib-boʻlib toʻlash imkoniyatini taqdim etish yoki rad etish toʻgʻrisidagi nizomni tasdiqlash haqida",
+          "url": "https://regulation.adliya.uz/project/8726/24490",
+          "portal_status": "DONE",
+          "discussion_start": "2026-02-07",
+          "discussion_end": "2026-02-22",
+          "organization": "O‘zbekiston Respublikasi Iqtisodiyot va moliya vazirligi"
+        },
+        {
+          "title": "Yoʻlovchi bojxona deklaratsiyasini toʻldirish va rasmiylashtirish tartibi toʻgʻrisidagi yoʻriqnomaga oʻzgartirish va qoʻshimchalar kiritish haqida",
+          "url": "https://regulation.adliya.uz/project/8830/24303",
+          "portal_status": "DONE",
+          "discussion_start": "2026-01-30",
+          "discussion_end": "2026-02-09",
+          "organization": "Iqtisodiyot va moliya vazirligi huzuridagi Bojxona qo‘mitasi"
+        },
+        {
+          "title": "Tovarlarni bojxona koʻzdan kechiruvi va bojxona koʻrigidan oʻtkazishda hamda namuna va (yoki) sinamalar olishda bojxona tartib-taomillarini amalga oshirish toʻgʻrisidagi yoʻriqnomani tasdiqlash haqidagi qaror, shuningdek unga oʻzgartirishlarni oʻz kuchini yoʻqotgan deb topish toʻgʻrisida",
+          "url": "https://regulation.adliya.uz/project/8595/22511",
+          "portal_status": "DONE",
+          "discussion_start": "2025-12-22",
+          "discussion_end": "2026-01-01",
+          "organization": "Iqtisodiyot va moliya vazirligi huzuridagi Bojxona qo‘mitasi"
+        },
+        {
+          "title": "Vazirlar Mahkamasining “Oʻzbekiston Respublikasi hududiga import qilishda bojxona boji va qoʻshilgan qiymat soligʻidan ozod etiladigan oʻxshashi respublikada ishlab chiqarilmaydigan yangi texnologik asbob-uskunalar roʻyxatini tasdiqlash toʻgʻrisida” 2021-yil 4-iyundagi 352-son qaroriga qoʻshimcha kiritish haqida ",
+          "url": "https://regulation.adliya.uz/project/8135/21803",
+          "portal_status": "DONE",
+          "discussion_start": "2026-01-10",
+          "discussion_end": "2026-01-25",
+          "organization": "O‘zbekiston Respublikasi Iqtisodiyot va moliya vazirligi"
+        },
+        {
+          "title": "Davriy bojxona toʻlovlarini toʻlash grafigini toʻldirish tartibi toʻgʻrisidagi yoʻriqnomani tasdiqlash haqida",
+          "url": "https://regulation.adliya.uz/project/7281/20489",
+          "portal_status": "DONE",
+          "discussion_start": "2025-11-14",
+          "discussion_end": "2025-11-24",
+          "organization": "O‘zbekiston Respublikasi Iqtisodiyot va moliya vazirligi"
+        },
+        {
+          "title": "Bojxona yuk deklaratsiyasini toʻldirish tartibi toʻgʻrisidagi yoʻriqnomaga oʻzgartirish va qoʻshimchalar kiritish haqida",
+          "url": "https://regulation.adliya.uz/project/7797/19801",
+          "portal_status": "DONE",
+          "discussion_start": "2025-10-31",
+          "discussion_end": "2025-11-10",
+          "organization": "O‘zbekiston Respublikasi Iqtisodiyot va moliya vazirligi"
+        },
+        {
+          "title": "Vazirlar Mahkamasining 2018-yil 30-yanvardagi 66-son qarori bilan tasdiqlangan Jismoniy shaxslar tomonidan Oʻzbekiston Respublikasi naqd valyutasi va naqd chet el valyutasini Oʻzbekiston Respublikasining bojxona chegarasi orqali olib kirish va olib chiqib ketish qoidalariga oʻzgartirish kiritish haqida",
+          "url": "https://regulation.adliya.uz/project/7533/19014",
+          "portal_status": "DONE",
+          "discussion_start": "2025-10-21",
+          "discussion_end": "2025-11-05",
+          "organization": "O‘zbekiston Respublikasi Markaziy banki"
+        },
+        {
+          "title": "Dastlabki, davriy va toʻliq boʻlmagan bojxona yuk deklaratsiyalarini rasmiylashtirish tartibi toʻgʻrisidagi nizomga oʻzgartirish va qoʻshimchalar kiritish haqida",
+          "url": "https://regulation.adliya.uz/project/7355/17637",
+          "portal_status": "DONE",
+          "discussion_start": "2025-09-09",
+          "discussion_end": "2025-09-24",
+          "organization": "O‘zbekiston Respublikasi Iqtisodiyot va moliya vazirligi"
+        },
+        {
+          "title": "“Bojxona qiymati deklaratsiyasini toʻldirish tartibi toʻgʻrisidagi yoʻriqnomani tasdiqlash haqida”gi qarorga oʻzgartirish va qoʻshimchalar kiritish toʻgʻrisida",
+          "url": "https://regulation.adliya.uz/project/7283/17202",
+          "portal_status": "DONE",
+          "discussion_start": "2025-09-10",
+          "discussion_end": "2025-09-25",
+          "organization": "O‘zbekiston Respublikasi Iqtisodiyot va moliya vazirligi"
+        },
+        {
+          "title": "Oʻzbekiston Respublikasining Bojxona kodeksiga qoʻshimcha  kiritish toʻgʻrisida",
+          "url": "https://regulation.adliya.uz/project/6802/16864",
+          "portal_status": "DONE",
+          "discussion_start": "2025-08-26",
+          "discussion_end": "2025-09-10",
+          "organization": "O‘zbekiston Respublikasi Iqtisodiyot va moliya vazirligi"
+        },
+        {
+          "title": "Tashqi iqtisodiy faoliyat qatnashchilari, bojxona rasmiylashtiruvi boʻyicha mutaxassislar hamda bojxona operatsiyalarida ishtirok  etuvchi boshqa shaxslarni oʻqitish hamda ularning malakasini oshirish tizimini tashkil etish chora-tadbirlari toʻgʻrisida",
+          "url": "https://regulation.adliya.uz/project/6924/16330",
+          "portal_status": "DONE",
+          "discussion_start": "2025-08-11",
+          "discussion_end": "2025-08-26",
+          "organization": "O‘zbekiston Respublikasi Iqtisodiyot va moliya vazirligi"
+        },
+        {
+          "title": "Olib chiqiladigan tovarlarning bojxona qiymati deklaratsiyasini toʻldirish tartibi toʻgʻrisidagi yoʻriqnomani tasdiqlash haqida",
+          "url": "https://regulation.adliya.uz/project/6670/14723",
+          "portal_status": "DONE",
+          "discussion_start": "2025-09-09",
+          "discussion_end": "2025-09-24",
+          "organization": "O‘zbekiston Respublikasi Iqtisodiyot va moliya vazirligi"
+        },
+        {
+          "title": "Davriy bojxona toʻlovlarini toʻlash grafigini  toʻldirish tartibi toʻgʻrisida yoʻriqnomani tasdiqlash haqida",
+          "url": "https://regulation.adliya.uz/project/6690/14722",
+          "portal_status": "DONE",
+          "discussion_start": "2025-08-21",
+          "discussion_end": "2025-09-05",
+          "organization": "O‘zbekiston Respublikasi Iqtisodiyot va moliya vazirligi"
+        },
+        {
+          "title": "Vazirlar Mahkamasining “Tovarlarni bojxona tranziti bojxona  rejimiga joylashtirish bilan bogʻliq operatsiyalarni tartibga solish  chora-tadbirlari toʻgʻrisida” 2022-yil 31-dekabrdagi 737-son qaroriga qoʻshimcha kiritish haqida",
+          "url": "https://regulation.adliya.uz/project/6480/13824",
+          "portal_status": "DONE",
+          "discussion_start": "2025-06-12",
+          "discussion_end": "2025-06-27",
+          "organization": "O‘zbekiston Respublikasi Iqtisodiyot va moliya vazirligi"
+        },
+        {
+          "title": "Davlat bojxona xizmati organlari tomonidan jismoniy va yuridik shaxslar uchun ixtiyoriy boʻlgan pullik xizmatlarni koʻrsatish tartibi toʻgʻrisidagi nizomni va pullik xizmatlar roʻyxatini tasdiqlash haqida",
+          "url": "https://regulation.adliya.uz/project/6309/12746",
+          "portal_status": "DONE",
+          "discussion_start": "2025-05-14",
+          "discussion_end": "2025-05-29",
+          "organization": "O‘zbekiston Respublikasi Iqtisodiyot va moliya vazirligi"
+        },
+        {
+          "title": "Tovarlarga nisbatan bojxona imtiyozlarni qoʻllash toʻgʻrisidagi dastlabki qarorni qabul qilish tartibi haqidagi nizomni tasdiqlash toʻgʻrisida",
+          "url": "https://regulation.adliya.uz/project/6191/12431",
+          "portal_status": "DONE",
+          "discussion_start": "2025-05-03",
+          "discussion_end": "2025-05-18",
+          "organization": "O‘zbekiston Respublikasi Iqtisodiyot va moliya vazirligi"
+        },
+        {
+          "title": "O‘zbekiston Respublikasi bojxona hududidan olib chiqiladigan tovarlarning bojxona qiymatini belgilash va deklaratsiyalash tartibi to‘g‘risidagi nizomni tasdiqlash haqida",
+          "url": "https://regulation.adliya.uz/project/5958/12198",
+          "portal_status": "DONE",
+          "discussion_start": "2025-05-06",
+          "discussion_end": "2025-05-21",
+          "organization": "O‘zbekiston Respublikasi Iqtisodiyot va moliya vazirligi"
+        },
+        {
+          "title": "Bojxona yuk deklaratsiyasini toʻldirish tartibi toʻgʻrisidagi yoʻriqnomaga qoʻshimcha va oʻzgartirishlar kiritish haqida\n\n",
+          "url": "https://regulation.adliya.uz/project/5861/11254",
+          "portal_status": "DONE",
+          "discussion_start": "2025-04-07",
+          "discussion_end": "2025-04-22",
+          "organization": "O‘zbekiston Respublikasi Iqtisodiyot va moliya vazirligi"
+        },
+        {
+          "title": "Bojxona bojxona sohasidagi tartib-taomillari yanada takomillashtirish, oʻz ahamiyatini yoʻqotgan hamda amalga oshirish mexanizmlari bilan taʼminlanmagan normalar va huquqiy boʻshliqlarni bartaraf etish toʻgʻrisida",
+          "url": "https://regulation.adliya.uz/project/3615/8157",
+          "portal_status": "DONE",
+          "discussion_start": "2025-02-11",
+          "discussion_end": "2025-02-26",
+          "organization": "O‘zbekiston Respublikasi Iqtisodiyot va moliya vazirligi"
+        },
+        {
+          "title": "Yoʻlovchi bojxona deklaratsiyasini toʻldirish va rasmiylashtirish tartibi toʻgʻrisidagi yoʻriqnomaga oʻzgartirish va qoʻshimchalar kiritish haqida",
+          "url": "https://regulation.adliya.uz/project/4679/7787",
+          "portal_status": "DONE",
+          "discussion_start": "2025-01-22",
+          "discussion_end": "2025-02-06",
+          "organization": "O‘zbekiston Respublikasi Iqtisodiyot va moliya vazirligi"
+        },
+        {
+          "title": "Temir yoʻl transporti yoʻlovchilarining qoʻl yukini, bagajini, valyutasini va valyuta boyliklarini bojxona nazoratidan oʻtkazish va rasmiylashtirish tartibi toʻgʻrisidagi nizomga oʻzgartirish va qoʻshimchalar kiritish haqida",
+          "url": "https://regulation.adliya.uz/project/4678/7786",
+          "portal_status": "DONE",
+          "discussion_start": "2025-01-22",
+          "discussion_end": "2025-02-06",
+          "organization": "O‘zbekiston Respublikasi Iqtisodiyot va moliya vazirligi"
+        },
+        {
+          "title": "Bojxona yuk deklaratsiyasini toʻldirish tartibi toʻgʻrisidagi yoʻriqnomaga oʻzgartirish va qoʻshimchalar kiritish haqida",
+          "url": "https://regulation.adliya.uz/project/4667/7784",
+          "portal_status": "DONE",
+          "discussion_start": "2025-01-22",
+          "discussion_end": "2025-02-06",
+          "organization": "O‘zbekiston Respublikasi Iqtisodiyot va moliya vazirligi"
+        },
+        {
+          "title": "Tadbirkorlik faoliyati subyektlarilarning bojxona sohasidagi muammolarini oʻrganish va hal etish boʻyicha ",
+          "url": "https://regulation.adliya.uz/project/2969/5764",
+          "portal_status": "DONE",
+          "discussion_start": "2024-12-23",
+          "discussion_end": "2025-01-07",
+          "organization": "O‘zbekiston Respublikasi Iqtisodiyot va moliya vazirligi"
+        },
+        {
+          "title": "Bojxona toʻlovlarini toʻlashning bosh taʼminotini qoʻllash tartibi toʻgʻrisidagi nizomni tasdiqlash haqida",
+          "url": "https://regulation.adliya.uz/project/2748/3765",
+          "portal_status": "DONE",
+          "discussion_start": "2024-10-22",
+          "discussion_end": "2024-11-06",
+          "organization": "O‘zbekiston Respublikasi Iqtisodiyot va moliya vazirligi"
+        },
+        {
+          "title": "Bojxona yuk deklaratsiyasini toʻldirish tartibi toʻgʻrisidagi  yoʻriqnomaga oʻzgartirish va qoʻshimchalar kiritish haqida",
+          "url": "https://regulation.adliya.uz/project/742/753",
+          "portal_status": "DONE",
+          "discussion_start": "2024-08-16",
+          "discussion_end": "2024-08-31",
+          "organization": "O‘zbekiston Respublikasi Iqtisodiyot va moliya vazirligi"
+        },
+        {
+          "title": "Bojxona yuk deklaratsiyasini toʻldirish tartibi toʻgʻrisidagi  yoʻriqnomaga oʻzgartirish va qoʻshimchalar kiritish haqida",
+          "url": "https://regulation.adliya.uz/project/742/727",
+          "portal_status": "DONE",
+          "discussion_start": "2024-08-06",
+          "discussion_end": "2024-08-21",
+          "organization": "O‘zbekiston Respublikasi Iqtisodiyot va moliya vazirligi"
+        }
+      ],
+      "checked_on": "2026-12-03"
+    },
+    "auditorlik": {
+      "term": "auditorlik",
+      "total": 3,
+      "truncated": false,
+      "projects": [
+        {
+          "title": "Auditorlik tashkiloti ishi sifatini tashqi nazoratdan o‘tkazishda “Xavfni tahlil qilish” elektron tizimini joriy etish tartibi to‘g‘risidagi nizomni tasdiqlash haqida",
+          "url": "https://regulation.adliya.uz/project/8811/30686",
+          "portal_status": "DONE",
+          "discussion_start": "2026-06-04",
+          "discussion_end": "2026-06-14",
+          "organization": "O‘zbekiston Respublikasi Iqtisodiyot va moliya vazirligi"
+        },
+        {
+          "title": "Auditorlik tashkilotlari uchun jinoiy faoliyatdan olingan daromadlarni legallashtirishga, terrorizmni moliyalashtirishga va ommaviy qirgʻin qurolini tarqatishni moliyalashtirishga qarshi kurashish boʻyicha ichki nazorat qoidalariga oʻzgartirish va qoʻshimchalar kiritish toʻgʻrisida",
+          "url": "https://regulation.adliya.uz/project/9783/27773",
+          "portal_status": "DONE",
+          "discussion_start": "2026-04-07",
+          "discussion_end": "2026-04-17",
+          "organization": "O‘zbekiston Respublikasi Iqtisodiyot va moliya vazirligi"
+        },
+        {
+          "title": "O‘zbekiston Respublikasida auditorlik faoliyatini yanada rivojlantirish konsepsiyasini tasdiqlash to‘g‘risida",
+          "url": "https://regulation.adliya.uz/project/9195/26032",
+          "portal_status": "DONE",
+          "discussion_start": "2026-03-12",
+          "discussion_end": "2026-03-27",
+          "organization": "O‘zbekiston Respublikasi Iqtisodiyot va moliya vazirligi"
+        }
+      ],
+      "checked_on": "2026-12-03"
+    },
+    "valyuta": {
+      "term": "valyuta",
+      "total": 17,
+      "truncated": false,
+      "projects": [
+        {
+          "title": "Oʻzbekiston Respublikasi Moliyaviy hisobotning milliy standarti (60-sonli MHMS) “Chet el valyutasidagi operatsiyalarni hisobga olish”ni tasdiqlash haqida",
+          "url": "https://regulation.adliya.uz/project/11900/37907",
+          "portal_status": "DONE",
+          "discussion_start": "2026-10-26",
+          "discussion_end": "2026-11-05",
+          "organization": "O‘zbekiston Respublikasi Iqtisodiyot va moliya vazirligi"
+        },
+        {
+          "title": "Oʻzbekiston Respublikasida valyuta va foiz xatarlarini boshqarish kompaniyasini tashkil etish toʻgʻrisida",
+          "url": "https://regulation.adliya.uz/project/11421/36570",
+          "portal_status": "DONE",
+          "discussion_start": "2026-09-30",
+          "discussion_end": "2026-10-15",
+          "organization": "O‘zbekiston Respublikasi Markaziy banki"
+        },
+        {
+          "title": "O‘zbekiston Respublikasida valyuta operatsiyalarini amalga oshirish qoidalarining  28-bandiga o‘zgartirish kiritish haqida",
+          "url": "https://regulation.adliya.uz/project/10673/32671",
+          "portal_status": "DONE",
+          "discussion_start": "2026-07-08",
+          "discussion_end": "2026-07-18",
+          "organization": "O‘zbekiston Respublikasi Markaziy banki"
+        },
+        {
+          "title": "Ochiq valyuta pozitsiyasini yuritish qoidalariga o‘zgartirish va qo‘shimcha kiritish haqida",
+          "url": "https://regulation.adliya.uz/project/10615/32060",
+          "portal_status": "DONE",
+          "discussion_start": "2026-06-30",
+          "discussion_end": "2026-07-10",
+          "organization": "O‘zbekiston Respublikasi Markaziy banki"
+        },
+        {
+          "title": "Ichki ishlar organlarining banklardagi hisobvaraqlaridan tezkor-qidiruv tadbirlarini o‘tkazish maqsadida naqd milliy va chet el valyutasini olish, ulardan foydalanish, saqlash hamda qaytarish tartibi to‘g‘risidagi nizomga o‘zgartirish va qo‘shimchalar kiritish haqida",
+          "url": "https://regulation.adliya.uz/project/9985/31601",
+          "portal_status": "DONE",
+          "discussion_start": "2026-06-19",
+          "discussion_end": "2026-06-29",
+          "organization": "O‘zbekiston Respublikasi Ichki ishlar vazirligi"
+        },
+        {
+          "title": "Kapital harakati bilan bogʻliq ayrim valyuta operatsiyalarini amalga oshirish tartibi toʻgʻrisidagi nizomni tasdiqlash haqidagi qarorga oʻzgartirishlar kiritish haqida",
+          "url": "https://regulation.adliya.uz/project/9586/30316",
+          "portal_status": "DONE",
+          "discussion_start": "2026-05-26",
+          "discussion_end": "2026-06-05",
+          "organization": "O‘zbekiston Respublikasi Markaziy banki"
+        },
+        {
+          "title": "Valyuta operatsiyalari amalga oshirilishining asoslanganligi yuzasidan monitoring olib borish tartibi toʻgʻrisidagi Nizomni tasdiqlash haqida",
+          "url": "https://regulation.adliya.uz/project/9878/30102",
+          "portal_status": "DONE",
+          "discussion_start": "2026-05-25",
+          "discussion_end": "2026-06-09",
+          "organization": "O‘zbekiston Respublikasi Soliq qo‘mitasi"
+        },
+        {
+          "title": "Oʻzbekiston Respublikasida valyuta operatsiyalarini amalga oshirish qoidalariga oʻzgartirish va qoʻshimchalar kiritish haqida",
+          "url": "https://regulation.adliya.uz/project/9578/26743",
+          "portal_status": "DONE",
+          "discussion_start": "2026-03-17",
+          "discussion_end": "2026-03-27",
+          "organization": "O‘zbekiston Respublikasi Markaziy banki"
+        },
+        {
+          "title": "Oʻzbekiston Respublikasi budjet hisobining standarti (4-sonli BHS) “Valyuta kursi oʻzgarishining taʼsiri”ni tasdiqlash toʻgʻrisida",
+          "url": "https://regulation.adliya.uz/project/9592/26707",
+          "portal_status": "DONE",
+          "discussion_start": "2026-03-17",
+          "discussion_end": "2026-03-27",
+          "organization": "O‘zbekiston Respublikasi Iqtisodiyot va moliya vazirligi"
+        },
+        {
+          "title": "Temir yoʻl transporti yoʻlovchilarining qoʻl yukini, bagajini, valyutasini va valyuta boyliklarini bojxona nazoratidan oʻtkazish va rasmiylashtirish tartibi toʻgʻrisidagi nizomning 1-bandiga oʻzgartirish kiritish haqida",
+          "url": "https://regulation.adliya.uz/project/9196/25056",
+          "portal_status": "DONE",
+          "discussion_start": "2026-02-14",
+          "discussion_end": "2026-02-24",
+          "organization": "Iqtisodiyot va moliya vazirligi huzuridagi Bojxona qo‘mitasi"
+        },
+        {
+          "title": "Kapital bozori sohasida «Tartibga solish qumdoni» maxsus huquqiy rejimi doirasida chet el valyutasida ifodalangan obligatsiyalarni chiqarish, joylashtirish, muomalada bo‘lishi va so‘ndirilishi tartibi to‘g‘risidagi nizomni tasdiqlash haqida",
+          "url": "https://regulation.adliya.uz/project/8987/24582",
+          "portal_status": "DONE",
+          "discussion_start": "2026-02-05",
+          "discussion_end": "2026-02-15",
+          "organization": "O‘zbekiston Respublikasi Istiqbolli loyihalar milliy agentligi"
+        },
+        {
+          "title": "Yuridik va jismoniy shaxslar tomonidan valyuta operatsiyalari amalga oshirilishining asoslanganligi yuzasidan monitoring olib borish tartibi toʻgʻrisidagi nizomga oʻzgartirish kiritish haqida",
+          "url": "https://regulation.adliya.uz/project/7960/20102",
+          "portal_status": "DONE",
+          "discussion_start": "2025-11-07",
+          "discussion_end": "2025-11-17",
+          "organization": "O‘zbekiston Respublikasi Soliq qo‘mitasi"
+        },
+        {
+          "title": "Vazirlar Mahkamasining 2018-yil 30-yanvardagi 66-son qarori bilan tasdiqlangan Jismoniy shaxslar tomonidan Oʻzbekiston Respublikasi naqd valyutasi va naqd chet el valyutasini Oʻzbekiston Respublikasining bojxona chegarasi orqali olib kirish va olib chiqib ketish qoidalariga oʻzgartirish kiritish haqida",
+          "url": "https://regulation.adliya.uz/project/7533/19014",
+          "portal_status": "DONE",
+          "discussion_start": "2025-10-21",
+          "discussion_end": "2025-11-05",
+          "organization": "O‘zbekiston Respublikasi Markaziy banki"
+        },
+        {
+          "title": "Ochiq valyuta pozitsiyasini yuritish qoidalariga o‘zgartirish va qo‘shimchalar kiritish haqida",
+          "url": "https://regulation.adliya.uz/project/7155/16532",
+          "portal_status": "DONE",
+          "discussion_start": "2025-08-13",
+          "discussion_end": "2025-08-28",
+          "organization": "O‘zbekiston Respublikasi Markaziy banki"
+        },
+        {
+          "title": "“Yuridik va jismoniy shaxslar tomonidan valyuta operatsiyalari amalga oshirilishining asoslanganligi yuzasidan monitoring olib borish tartibi toʻgʻrisidagi nizomni tasdiqlash haqida”gi qarorga oʻzgartirishlar kiritish haqida ",
+          "url": "https://regulation.adliya.uz/project/5780/10678",
+          "portal_status": "DONE",
+          "discussion_start": "2025-03-27",
+          "discussion_end": "2025-04-11",
+          "organization": "O‘zbekiston Respublikasi Soliq qo‘mitasi"
+        },
+        {
+          "title": "Temir yoʻl transporti yoʻlovchilarining qoʻl yukini, bagajini, valyutasini va valyuta boyliklarini bojxona nazoratidan oʻtkazish va rasmiylashtirish tartibi toʻgʻrisidagi nizomga oʻzgartirish va qoʻshimchalar kiritish haqida",
+          "url": "https://regulation.adliya.uz/project/4678/7786",
+          "portal_status": "DONE",
+          "discussion_start": "2025-01-22",
+          "discussion_end": "2025-02-06",
+          "organization": "O‘zbekiston Respublikasi Iqtisodiyot va moliya vazirligi"
+        },
+        {
+          "title": "Davlat buyurtmachilari tomonidan milliy valyutadagi korporativ bank kartalari (xarid kartalari) orqali davlat xaridlarini amalga oshirish tartibi to‘g‘risidagi nizomni tasdiqlash haqida",
+          "url": "https://regulation.adliya.uz/project/2375/4339",
+          "portal_status": "DONE",
+          "discussion_start": "2024-11-07",
+          "discussion_end": "2024-11-22",
+          "organization": "O‘zbekiston Respublikasi Iqtisodiyot va moliya vazirligi"
+        }
+      ],
+      "checked_on": "2026-12-03"
+    },
+    "davlat budjeti": {
+      "term": "davlat budjeti",
+      "total": 15,
+      "truncated": false,
+      "projects": [
+        {
+          "title": "Davlat budjeti mablagʻlari hisobidan imtiyozli toifaga kiruvchi shaxslar davolanadigan kasalliklar roʻyxatiga qoʻshimcha va oʻzgartirish kiritish toʻgʻrisida",
+          "url": "https://regulation.adliya.uz/project/12274/39665",
+          "portal_status": "IN_DISCUSSION",
+          "discussion_start": "2026-12-01",
+          "discussion_end": "2026-12-11",
+          "organization": "O‘zbekiston Respublikasi Sog‘liqni saqlash vazirligi"
+        },
+        {
+          "title": "“Oʻzbekiston Respublikasi Davlat budjetidan moliyalashtiriladigan budjet tashkilotlari boʻyicha tarmoq, shtatlar va kontingentga doir rejaning bajarilishi toʻgʻrisidagi choraklik va yillik hisobot shakllarini tasdiqlash haqida”gi buyruqqa qo‘shimchalar kiritish toʻgʻrisida",
+          "url": "https://regulation.adliya.uz/project/11728/37365",
+          "portal_status": "DONE",
+          "discussion_start": "2026-10-15",
+          "discussion_end": "2026-10-25",
+          "organization": "O‘zbekiston Respublikasi Iqtisodiyot va moliya vazirligi"
+        },
+        {
+          "title": "Oʻzbekiston Respublikasi Vazirlar Mahkamasining \"Yosh oilalarga ajratiladigan ipoteka kreditlari boʻyicha Davlat budjetidan foiz subsidiyasi toʻlash tartibi toʻgʻrisidagi nizomni tasdiqlash haqida\"gi Qarori ",
+          "url": "https://regulation.adliya.uz/project/10770/33659",
+          "portal_status": "DONE",
+          "discussion_start": "2026-08-07",
+          "discussion_end": "2026-08-22",
+          "organization": "O‘zbekiston Respublikasi Markaziy banki"
+        },
+        {
+          "title": "Oʻzbekiston Respublikasi Davlat budjetini tuzish va ijro etish qoidalariga  qoʻshimcha va o‘zgartirishlar kiritish haqida",
+          "url": "https://regulation.adliya.uz/project/10109/30312",
+          "portal_status": "DONE",
+          "discussion_start": "2026-05-26",
+          "discussion_end": "2026-06-05",
+          "organization": "O‘zbekiston Respublikasi Iqtisodiyot va moliya vazirligi"
+        },
+        {
+          "title": "Islom Karimov nomidagi Toshkent davlat texnika universiteti tasarrufidagi “Fan va taraqqiyot” davlat muassasasini davlat budjeti mablag‘lari hisobidan bazaviy moliyalashtirishga o‘tkazilishi munosabati bilan Vazirlar Mahkamasining “Davlat ilmiy tashkilotlarini O‘zbekiston Respublikasi Davlat budjeti mablag‘lari hisobidan bazaviy moliyalashtirishga o‘tkazish to‘g‘risida” 2021-yil 26-maydagi 326-son qaroriga  o‘zgartirish va qo‘shimchalar kiritish haqida",
+          "url": "https://regulation.adliya.uz/project/9472/28546",
+          "portal_status": "DONE",
+          "discussion_start": "2026-04-29",
+          "discussion_end": "2026-05-14",
+          "organization": "O‘zbekiston Respublikasi Oliy taʼlim, fan va innovatsiyalar vazirligi"
+        },
+        {
+          "title": "Oʻzbekiston Respublikasi Davlat budjetini tuzish va ijro etish qoidalariga qoʻshimcha va oʻzgartirishlar kiritish toʻgʻrisida",
+          "url": "https://regulation.adliya.uz/project/8708/22928",
+          "portal_status": "DONE",
+          "discussion_start": "2025-12-30",
+          "discussion_end": "2026-01-09",
+          "organization": "O‘zbekiston Respublikasi Iqtisodiyot va moliya vazirligi"
+        },
+        {
+          "title": "Oʻzbekiston Respublikasi Davlat budjetini tuzish va ijro etish qoidalariga qoʻshimcha va oʻzgartirishlar kiritish toʻgʻrisida",
+          "url": "https://regulation.adliya.uz/project/8160/20806",
+          "portal_status": "DONE",
+          "discussion_start": "2025-11-21",
+          "discussion_end": "2025-12-01",
+          "organization": "O‘zbekiston Respublikasi Iqtisodiyot va moliya vazirligi"
+        },
+        {
+          "title": "O‘zbekiston Respublikasi Davlat budjeti pul mablag‘larini kassali rejalashtirish va boshqarishni amalga oshirish bo‘yicha hujjat shakllari va ularni taqdim qilish tartibi to‘g‘risidagi yo‘riqnomaga oʻzgartirishlar kiritish haqida",
+          "url": "https://regulation.adliya.uz/project/7258/17088",
+          "portal_status": "DONE",
+          "discussion_start": "2025-08-25",
+          "discussion_end": "2025-09-09",
+          "organization": "O‘zbekiston Respublikasi Iqtisodiyot va moliya vazirligi"
+        },
+        {
+          "title": "Ayrim toifadagi oilalar farzandlarini qabul qilgan oilaviy nodavlat maktabgacha taʼlim tashkilotlariga ushbu bolalar taʼminoti uchun ota-onalar toʻlovining bir qismini Davlat budjetidan qoplab berish tartibi toʻgʻrisidagi nizomni tasdiqlash haqida",
+          "url": "https://regulation.adliya.uz/project/7045/16238",
+          "portal_status": "DONE",
+          "discussion_start": "2025-08-06",
+          "discussion_end": "2025-08-21",
+          "organization": "O‘zbekiston Respublikasi Maktabgacha va maktab ta‘limi vazirligi"
+        },
+        {
+          "title": "“Geologiya-qidiruv ishlari yillik dasturlarini Oʻzbekiston Respublikasining Davlat budjetidan moliyalashtirish tartibi toʻgʻrisidagi nizomni tasdiqlash haqida”gi qarorni oʻz kuchini yoʻqotgan deb topish toʻgʻrisida",
+          "url": "https://regulation.adliya.uz/project/6260/12488",
+          "portal_status": "DONE",
+          "discussion_start": "2025-05-05",
+          "discussion_end": "2025-05-20",
+          "organization": "O‘zbekiston Respublikasi Iqtisodiyot va moliya vazirligi"
+        },
+        {
+          "title": "Davlat budjeti mablag‘lari hisobidan imtiyozli toifaga kiruvchi shaxslar davolanadigan kasalliklar ro‘yxatini tasdiqlash to‘g‘risida",
+          "url": "https://regulation.adliya.uz/project/5536/10187",
+          "portal_status": "DONE",
+          "discussion_start": "2025-04-22",
+          "discussion_end": "2025-04-23",
+          "organization": "O‘zbekiston Respublikasi Sog‘liqni saqlash vazirligi"
+        },
+        {
+          "title": "“Oʻzbekiston Respublikasining Davlat budjetiga tushumlar toʻgʻrisidagi maʼlumotlarni yigʻish va ayirboshlash tartibi haqidagi nizomni tasdiqlash toʻgʻrisida”gi qarorni oʻz kuchini yoʻqotgan deb topish toʻgʻrisida",
+          "url": "https://regulation.adliya.uz/project/3215/4689",
+          "portal_status": "DONE",
+          "discussion_start": "2024-11-11",
+          "discussion_end": "2024-11-26",
+          "organization": "O‘zbekiston Respublikasi Iqtisodiyot va moliya vazirligi"
+        },
+        {
+          "title": "“Oʻzbekiston Respublikasi Davlat budjetidan moliyalashtiriladigan budjet tashkilotlari boʻyicha tarmoq, shtatlar va kontingentga doir rejaning bajarilishi toʻgʻrisidagi choraklik va yillik hisobot shakllarini tasdiqlash haqida”gi buyruqqa oʻzgartirishlar kiritish toʻgʻrisida",
+          "url": "https://regulation.adliya.uz/project/3150/4559",
+          "portal_status": "DONE",
+          "discussion_start": "2024-11-11",
+          "discussion_end": "2024-11-26",
+          "organization": "O‘zbekiston Respublikasi Iqtisodiyot va moliya vazirligi"
+        },
+        {
+          "title": "Imtiyozli toifaga kiruvchi shaxslarni elektron axborot tizimi orqali hisobga olish va navbat asosida davolanishga yoʻllash tizimiga oʻtkazilgan davlat tibbiyot muassasalarida Davlat budjeti mablagʻlari hisobidan davolanadigan kasalliklar roʻyxatiga qoʻshimchalar kiritish toʻgʻrisida ",
+          "url": "https://regulation.adliya.uz/project/3012/4183",
+          "portal_status": "DONE",
+          "discussion_start": "2024-10-30",
+          "discussion_end": "2024-11-14",
+          "organization": "O‘zbekiston Respublikasi Sog‘liqni saqlash vazirligi"
+        },
+        {
+          "title": "Davlat budjeti mablagʻlari hisobidan amalga oshiriladigan  bino va inshootlarni kapital taʼmirlashni moliyalashtirish va manzilli roʻyxatlarini shakllantirish tartibi toʻgʻrisidagi nizomni tasdiqlash haqida",
+          "url": "https://regulation.adliya.uz/project/493/324",
+          "portal_status": "DONE",
+          "discussion_start": "2024-07-23",
+          "discussion_end": "2024-08-07",
+          "organization": "O‘zbekiston Respublikasi Iqtisodiyot va moliya vazirligi"
+        }
+      ],
+      "checked_on": "2026-12-03"
+    }
+  }
+}

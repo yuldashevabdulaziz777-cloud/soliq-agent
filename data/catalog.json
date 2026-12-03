@@ -1,0 +1,489 @@
+{
+  "soliq": {
+    "id": "-4674902",
+    "name": "Soliq kodeksi",
+    "kind": "article",
+    "topics": [
+      "soliq",
+      "qqs",
+      "aksiz",
+      "foyda",
+      "aylanma",
+      "mulk",
+      "yer",
+      "hisobot"
+    ]
+  },
+  "bhms5": {
+    "id": "-7058293",
+    "name": "5-son BHMS — Asosiy vositalar",
+    "kind": "bhms5",
+    "topics": [
+      "amortizatsiya",
+      "asosiy vosita",
+      "bhms"
+    ]
+  },
+  "accounting": {
+    "id": "-2931253",
+    "name": "Buxgalteriya hisobi to‘g‘risidagi qonun",
+    "kind": "article",
+    "topics": [
+      "buxgalteriya",
+      "hisob",
+      "moliyaviy hisobot",
+      "inventarizatsiya",
+      "hujjat",
+      "hisob siyosati"
+    ]
+  },
+  "labor": {
+    "id": "-6257288",
+    "name": "Mehnat kodeksi",
+    "kind": "article",
+    "topics": [
+      "ish haqi",
+      "oylik",
+      "tatil",
+      "mehnat",
+      "xodim",
+      "ish vaqti",
+      "ortacha ish haqi",
+      "ishdan"
+    ]
+  },
+  "efactura": {
+    "id": "-4948595",
+    "name": "VMQ-489 — QQS ma’murchiligi va hisobvaraq-faktura",
+    "kind": "block",
+    "topics": [
+      "qqs",
+      "ehf",
+      "elektron hisobvaraq",
+      "hisobvaraq faktura",
+      "faktura",
+      "royxat"
+    ]
+  },
+  "tax_forms": {
+    "id": "-4745555",
+    "name": "3221 — Soliq hisoboti shakllari",
+    "kind": "block",
+    "topics": [
+      "soliq hisobot",
+      "deklaratsiya",
+      "hisobot shakl"
+    ]
+  },
+  "reports": {
+    "id": "-7194594",
+    "name": "3567 — Moliyaviy hisobot tarkibi va taqdim etish muddatlari",
+    "kind": "block",
+    "topics": [
+      "moliyaviy hisobot",
+      "hisobot muddat",
+      "balans",
+      "hisobot shakl"
+    ]
+  },
+  "reform": {
+    "id": "-7728924",
+    "name": "PQ-282 — Moliyaviy hisob tizimini takomillashtirish",
+    "kind": "block",
+    "topics": [
+      "mhms",
+      "mhxs",
+      "otish",
+      "jamoat ahamiyatiga ega",
+      "moliyaviy hisobot"
+    ]
+  },
+  "mhms1": {
+    "id": "8405084",
+    "name": "1-son MHMS — Moliyaviy hisobotlarda axborot taqdimoti",
+    "kind": "block",
+    "topics": [
+      "moliyaviy hisobot",
+      "balans",
+      "axborot",
+      "mhms",
+      "hisobot taqdim"
+    ]
+  },
+  "mhms2": {
+    "id": "8130039",
+    "name": "2-son MHMS — Hisob siyosati va hisob baholari",
+    "kind": "block",
+    "topics": [
+      "hisob siyosati",
+      "hisob baho",
+      "amortizatsiya",
+      "xato",
+      "mhms"
+    ]
+  },
+  "mhms_framework": {
+    "id": "8261487",
+    "name": "3854 — Moliyaviy hisobotning konseptual asoslari",
+    "kind": "block",
+    "topics": [
+      "moliyaviy hisobot",
+      "aktiv",
+      "majburiyat",
+      "kapital",
+      "daromad",
+      "mhms"
+    ]
+  },
+  "mhms70": {
+    "id": "8514080",
+    "name": "70-son MHMS — Qishloq xo‘jaligi faoliyati hisobi",
+    "kind": "block",
+    "topics": [
+      "qishloq xojaligi",
+      "biologik aktiv",
+      "fermer",
+      "mhms"
+    ]
+  },
+  "bhms1": {
+    "id": "-7050497",
+    "name": "1-son BHMS — Moliyaviy hisobotni taqdim etish va hisob siyosati",
+    "kind": "block",
+    "topics": [
+      "moliyaviy hisobot",
+      "hisob siyosati",
+      "balans",
+      "bhms"
+    ]
+  },
+  "bhms4": {
+    "id": "-4890446",
+    "name": "4-son BHMS — Tovar-moddiy zaxiralar",
+    "kind": "block",
+    "topics": [
+      "zaxira",
+      "tovar moddiy",
+      "tannarx",
+      "fifo",
+      "ombor",
+      "bhms"
+    ]
+  },
+  "bhms6": {
+    "id": "-1473352",
+    "name": "6-son BHMS — Ijara hisobi",
+    "kind": "block",
+    "topics": [
+      "ijara",
+      "lizing",
+      "bhms"
+    ]
+  },
+  "bhms11": {
+    "id": "-7036274",
+    "name": "11-son BHMS — Ilmiy-tadqiqot ishlari xarajatlari",
+    "kind": "block",
+    "topics": [
+      "tadqiqot",
+      "tajriba",
+      "bhms"
+    ]
+  },
+  "bhms12": {
+    "id": "-7025356",
+    "name": "12-son BHMS — Moliyaviy investitsiyalar",
+    "kind": "block",
+    "topics": [
+      "investitsiya",
+      "qimmatli qogoz",
+      "bhms"
+    ]
+  },
+  "bhms21": {
+    "id": "-7282737",
+    "name": "21-son BHMS — Hisobvaraqlar rejasi",
+    "kind": "block",
+    "topics": [
+      "hisobvaraq",
+      "provodka",
+      "debet",
+      "kredit",
+      "bhms"
+    ]
+  },
+  "cash": {
+    "id": "-4603329",
+    "name": "VMQ-943 — Onlayn nazorat-kassa va virtual kassa",
+    "kind": "block",
+    "topics": [
+      "kassa",
+      "chek",
+      "virtual kassa",
+      "savdo"
+    ]
+  },
+  "ifrs_registry": {
+    "id": "-6312360",
+    "name": "3400 — O‘zbekistonda tan olingan MHXS va tushuntirishlar",
+    "kind": "registry",
+    "topics": [
+      "mhxs",
+      "ias",
+      "ifrs",
+      "bhxs"
+    ]
+  },
+  "bhms2": {
+    "id": "-7051181",
+    "name": "2-son BHMS — Asosiy xo‘jalik faoliyatidan daromadlar",
+    "kind": "block",
+    "topics": [
+      "daromad",
+      "xaridor"
+    ]
+  },
+  "bhms7": {
+    "id": "-7058929",
+    "name": "7-son BHMS — Nomoddiy aktivlar",
+    "kind": "block",
+    "topics": [
+      "nomoddiy aktiv",
+      "amortizatsiya"
+    ]
+  },
+  "bhms8": {
+    "id": "-7036406",
+    "name": "8-son BHMS — Konsolidatsiyalashgan moliyaviy hisobot",
+    "kind": "block",
+    "topics": [
+      "konsolidatsiya",
+      "shoba"
+    ]
+  },
+  "bhms9": {
+    "id": "-7282782",
+    "name": "9-son BHMS — Pul oqimlari to‘g‘risidagi hisobot",
+    "kind": "block",
+    "topics": [
+      "pul oqimi",
+      "mablag"
+    ]
+  },
+  "bhms10": {
+    "id": "-7034043",
+    "name": "10-son BHMS — Davlat yordami hisobi",
+    "kind": "block",
+    "topics": [
+      "davlat yordami",
+      "subsidiya"
+    ]
+  },
+  "bhms16": {
+    "id": "-7044898",
+    "name": "16-son BHMS — Hisobot sanasidan keyingi hodisalar",
+    "kind": "block",
+    "topics": [
+      "hisobot sanasi",
+      "hodisa"
+    ]
+  },
+  "bhms17": {
+    "id": "-7033180",
+    "name": "17-son BHMS — Kapital qurilishning pudrat shartnomalari",
+    "kind": "block",
+    "topics": [
+      "qurilish",
+      "pudrat"
+    ]
+  },
+  "bhms19": {
+    "id": "-7058433",
+    "name": "19-son BHMS — Inventarizatsiya",
+    "kind": "block",
+    "topics": [
+      "inventarizatsiya",
+      "kamomad",
+      "ortiqcha"
+    ]
+  },
+  "bhms20": {
+    "id": "-2222824",
+    "name": "20-son BHMS — Kichik tadbirkorlik uchun soddalashtirilgan hisob",
+    "kind": "block",
+    "topics": [
+      "kichik tadbirkor",
+      "soddalashtirilgan"
+    ]
+  },
+  "bhms22": {
+    "id": "-7270343",
+    "name": "22-son BHMS — Chet el valyutasidagi aktivlar va majburiyatlar",
+    "kind": "block",
+    "topics": [
+      "valyuta",
+      "kurs"
+    ]
+  },
+  "bhms23": {
+    "id": "-7045426",
+    "name": "23-son BHMS — Qayta tashkil etishda moliyaviy hisobot",
+    "kind": "block",
+    "topics": [
+      "qayta tashkil etish",
+      "qoshilish",
+      "bolinish"
+    ]
+  },
+  "bhms24": {
+    "id": "-1512384",
+    "name": "24-son BHMS — Qarzlar bo‘yicha xarajatlar",
+    "kind": "block",
+    "topics": [
+      "qarz",
+      "kredit",
+      "foiz"
+    ]
+  },
+  "documents": {
+    "id": "-7041901",
+    "name": "3538 — Buxgalteriya hujjatlari va hujjat aylanishi",
+    "kind": "block",
+    "topics": [
+      "hujjat",
+      "imzo",
+      "boshlangich hujjat"
+    ]
+  },
+  "mhms77": {
+    "id": "8379837",
+    "name": "77-son MHMS — NNTlar uchun soddalashtirilgan hisob",
+    "kind": "block",
+    "topics": [
+      "notijorat",
+      "nnt",
+      "mhms"
+    ]
+  },
+  "audit": {
+    "id": "-5307886",
+    "name": "Auditorlik faoliyati to‘g‘risidagi qonun",
+    "kind": "article",
+    "topics": [
+      "audit",
+      "auditor",
+      "majburiy auditorlik"
+    ]
+  },
+  "customs": {
+    "id": "-2876354",
+    "name": "Bojxona kodeksi",
+    "kind": "article",
+    "topics": [
+      "bojxona",
+      "import",
+      "eksport",
+      "deklarant",
+      "bojxona qiymati"
+    ]
+  },
+  "currency": {
+    "id": "-4562834",
+    "name": "Valyutani tartibga solish to‘g‘risidagi qonun",
+    "kind": "article",
+    "topics": [
+      "valyuta",
+      "rezident",
+      "bank",
+      "chet el valyutasi"
+    ]
+  },
+  "civil1": {
+    "id": "-111189",
+    "name": "Fuqarolik kodeksi — birinchi qism",
+    "kind": "article",
+    "topics": [
+      "shartnoma",
+      "mulk",
+      "majburiyat",
+      "bitim",
+      "da’vo"
+    ]
+  },
+  "civil2": {
+    "id": "-180552",
+    "name": "Fuqarolik kodeksi — ikkinchi qism",
+    "kind": "article",
+    "topics": [
+      "shartnoma",
+      "ijara",
+      "oldi sotdi",
+      "pudrat",
+      "qarz"
+    ]
+  },
+  "llc": {
+    "id": "-8151376",
+    "name": "Mas’uliyati cheklangan jamiyatlar to‘g‘risidagi qonun",
+    "kind": "article",
+    "topics": [
+      "dividend",
+      "ustav",
+      "hissa",
+      "ulush",
+      "masuliyati cheklangan jamiyat"
+    ]
+  },
+  "budget2026": {
+    "id": "-7949060",
+    "name": "2026-yil uchun Davlat budjeti",
+    "kind": "block",
+    "topics": [
+      "davlat budjeti",
+      "minimal",
+      "mulk",
+      "yer"
+    ],
+    "reporting_year": 2026
+  },
+  "budget2025": {
+    "id": "-7277618",
+    "name": "2025-yil uchun Davlat budjeti",
+    "kind": "block",
+    "topics": [
+      "davlat budjeti",
+      "minimal",
+      "mulk",
+      "yer"
+    ],
+    "reporting_year": 2025
+  },
+  "ifrs_order": {
+    "id": "-4966554",
+    "name": "VMQ-507 — MHXS matnini tan olish tartibi",
+    "kind": "block",
+    "topics": [
+      "mhxs",
+      "standartlarni tan olish"
+    ]
+  },
+  "ifrs_transition": {
+    "id": "-4746047",
+    "name": "PQ-4611 — MHXSga o‘tish chora-tadbirlari",
+    "kind": "block",
+    "topics": [
+      "mhxs",
+      "majburiy mhxs",
+      "mhxsga otish"
+    ]
+  },
+  "vat_register": {
+    "id": "-5650010",
+    "name": "VMQ-595 — QQS to‘lovchisi sifatida maxsus ro‘yxat",
+    "kind": "block",
+    "topics": [
+      "qqs royxat",
+      "maxsus royxat"
+    ]
+  }
+}

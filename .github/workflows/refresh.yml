@@ -1,0 +1,36 @@
+name: Check official legal sources
+
+on:
+  schedule:
+    - cron: '23 1 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: mkdir refresh-output
+      - name: Refresh known legal sources and published projects
+        run: python tools/refresh.py > refresh-output/refresh.json
+      - name: Discover related documents for review
+        if: always()
+        run: python tools/discover_lexuz.py accounting soliq reform > refresh-output/discovery.json
+      - name: Save coverage and verified snapshots
+        if: always()
+        run: |
+          python soliq.py coverage > refresh-output/coverage.json
+          tar -czf refresh-output/legal-data.tgz data
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: legal-source-refresh
+          path: refresh-output/
+          retention-days: 14

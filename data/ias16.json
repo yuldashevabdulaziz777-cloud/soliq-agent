@@ -1,0 +1,20 @@
+{
+  "source": "ias16",
+  "edition": "21.11.2026",
+  "start": "2026-11-21",
+  "checked_on": "2026-12-03",
+  "history": ["21.11.2026"],
+  "url": "https://lex.uz/uz/acts/-6312360#-8642048",
+  "standard_file": "https://lex.uz/uz/files/8642049.zip",
+  "amendment_url": "https://lex.uz/uz/acts/8616975?ONDATE=21.11.2026+00#8634298",
+  "text_type": "mazmuni",
+  "sections": [
+    {"id": "43", "title": "Amortizatsiya: muhim komponentlar", "paragraphs": [{"text": "Asosiy vositaning qiymati jihatidan muhim komponentlari bo‘yicha amortizatsiya alohida hisoblanadi."}]},
+    {"id": "50", "title": "Amortizatsiya: foydali xizmat muddati", "paragraphs": [{"text": "Amortizatsiyalanadigan qiymat aktivning foydali xizmat muddati davomida tizimli ravishda taqsimlanadi."}]},
+    {"id": "51", "title": "Amortizatsiya: xizmat muddati va tugatish qiymatini qayta ko‘rish", "paragraphs": [{"text": "Foydali xizmat muddati va tugatish qiymati kamida har bir moliyaviy yil yakunida qayta ko‘rib chiqiladi. Baholar o‘zgarsa, IAS 8 bo‘yicha hisob bahosi o‘zgarishi sifatida aks ettiriladi."}]},
+    {"id": "53", "title": "Amortizatsiya bazasi", "paragraphs": [{"text": "Amortizatsiyalanadigan qiymatni aniqlashda aktivning tugatish qiymati chegiriladi."}]},
+    {"id": "55", "title": "Amortizatsiya boshlanadigan sana", "paragraphs": [{"text": "Aktiv rahbariyat nazarda tutgan tarzda ishlatish uchun kerakli joy va holatga keltirilganda amortizatsiya boshlanadi."}]},
+    {"id": "60", "title": "Amortizatsiya usulini tanlash", "paragraphs": [{"text": "Usul kelgusida aktivdan olinadigan iqtisodiy nafning iste’mol qilinish xarakteriga mos kelishi kerak."}]},
+    {"id": "62", "title": "Amortizatsiya: hisoblash usullari", "paragraphs": [{"text": "Standart misol sifatida to‘g‘ri chiziqli, kamayib boruvchi qoldiq va ishlab chiqarish hajmiga asoslangan usullarni keltiradi."}]}
+  ]
+}
